@@ -5,87 +5,87 @@
 #include "../Types.hpp"
 
 #define WORLDSTATEAPI \
-    {"ReadReceivedWorldstate",            WorldstateFunctions::ReadReceivedWorldstate},\
+    TES3MP_SCRIPT_FUNCTION("ReadReceivedWorldstate",            WorldstateFunctions::ReadReceivedWorldstate),\
     \
-    {"CopyReceivedWorldstateToStore",     WorldstateFunctions::CopyReceivedWorldstateToStore},\
+    TES3MP_SCRIPT_FUNCTION("CopyReceivedWorldstateToStore",     WorldstateFunctions::CopyReceivedWorldstateToStore),\
     \
-    {"ClearKillChanges",                  WorldstateFunctions::ClearKillChanges},\
-    {"ClearMapChanges",                   WorldstateFunctions::ClearMapChanges},\
-    {"ClearClientGlobals",                WorldstateFunctions::ClearClientGlobals},\
+    TES3MP_SCRIPT_FUNCTION("ClearKillChanges",                  WorldstateFunctions::ClearKillChanges),\
+    TES3MP_SCRIPT_FUNCTION("ClearMapChanges",                   WorldstateFunctions::ClearMapChanges),\
+    TES3MP_SCRIPT_FUNCTION("ClearClientGlobals",                WorldstateFunctions::ClearClientGlobals),\
     \
-    {"GetKillChangesSize",                WorldstateFunctions::GetKillChangesSize},\
-    {"GetMapChangesSize",                 WorldstateFunctions::GetMapChangesSize},\
-    {"GetClientGlobalsSize",              WorldstateFunctions::GetClientGlobalsSize},\
+    TES3MP_SCRIPT_FUNCTION("GetKillChangesSize",                WorldstateFunctions::GetKillChangesSize),\
+    TES3MP_SCRIPT_FUNCTION("GetMapChangesSize",                 WorldstateFunctions::GetMapChangesSize),\
+    TES3MP_SCRIPT_FUNCTION("GetClientGlobalsSize",              WorldstateFunctions::GetClientGlobalsSize),\
     \
-    {"GetKillRefId",                      WorldstateFunctions::GetKillRefId},\
-    {"GetKillNumber",                     WorldstateFunctions::GetKillNumber},\
+    TES3MP_SCRIPT_FUNCTION("GetKillRefId",                      WorldstateFunctions::GetKillRefId),\
+    TES3MP_SCRIPT_FUNCTION("GetKillNumber",                     WorldstateFunctions::GetKillNumber),\
     \
-    {"GetWeatherRegion",                  WorldstateFunctions::GetWeatherRegion},\
-    {"GetWeatherCurrent",                 WorldstateFunctions::GetWeatherCurrent},\
-    {"GetWeatherNext",                    WorldstateFunctions::GetWeatherNext},\
-    {"GetWeatherQueued",                  WorldstateFunctions::GetWeatherQueued},\
-    {"GetWeatherTransitionFactor",        WorldstateFunctions::GetWeatherTransitionFactor},\
+    TES3MP_SCRIPT_FUNCTION("GetWeatherRegion",                  WorldstateFunctions::GetWeatherRegion),\
+    TES3MP_SCRIPT_FUNCTION("GetWeatherCurrent",                 WorldstateFunctions::GetWeatherCurrent),\
+    TES3MP_SCRIPT_FUNCTION("GetWeatherNext",                    WorldstateFunctions::GetWeatherNext),\
+    TES3MP_SCRIPT_FUNCTION("GetWeatherQueued",                  WorldstateFunctions::GetWeatherQueued),\
+    TES3MP_SCRIPT_FUNCTION("GetWeatherTransitionFactor",        WorldstateFunctions::GetWeatherTransitionFactor),\
     \
-    {"GetMapTileCellX",                   WorldstateFunctions::GetMapTileCellX},\
-    {"GetMapTileCellY",                   WorldstateFunctions::GetMapTileCellY},\
+    TES3MP_SCRIPT_FUNCTION("GetMapTileCellX",                   WorldstateFunctions::GetMapTileCellX),\
+    TES3MP_SCRIPT_FUNCTION("GetMapTileCellY",                   WorldstateFunctions::GetMapTileCellY),\
     \
-    {"GetClientGlobalId",                 WorldstateFunctions::GetClientGlobalId},\
-    {"GetClientGlobalVariableType",       WorldstateFunctions::GetClientGlobalVariableType},\
-    {"GetClientGlobalIntValue",           WorldstateFunctions::GetClientGlobalIntValue},\
-    {"GetClientGlobalFloatValue",         WorldstateFunctions::GetClientGlobalFloatValue},\
+    TES3MP_SCRIPT_FUNCTION("GetClientGlobalId",                 WorldstateFunctions::GetClientGlobalId),\
+    TES3MP_SCRIPT_FUNCTION("GetClientGlobalVariableType",       WorldstateFunctions::GetClientGlobalVariableType),\
+    TES3MP_SCRIPT_FUNCTION("GetClientGlobalIntValue",           WorldstateFunctions::GetClientGlobalIntValue),\
+    TES3MP_SCRIPT_FUNCTION("GetClientGlobalFloatValue",         WorldstateFunctions::GetClientGlobalFloatValue),\
     \
-    {"SetAuthorityRegion",                WorldstateFunctions::SetAuthorityRegion},\
+    TES3MP_SCRIPT_FUNCTION("SetAuthorityRegion",                WorldstateFunctions::SetAuthorityRegion),\
     \
-    {"SetWeatherRegion",                  WorldstateFunctions::SetWeatherRegion},\
-    {"SetWeatherForceState",              WorldstateFunctions::SetWeatherForceState},\
-    {"SetWeatherCurrent",                 WorldstateFunctions::SetWeatherCurrent},\
-    {"SetWeatherNext",                    WorldstateFunctions::SetWeatherNext},\
-    {"SetWeatherQueued",                  WorldstateFunctions::SetWeatherQueued},\
-    {"SetWeatherTransitionFactor",        WorldstateFunctions::SetWeatherTransitionFactor},\
+    TES3MP_SCRIPT_FUNCTION("SetWeatherRegion",                  WorldstateFunctions::SetWeatherRegion),\
+    TES3MP_SCRIPT_FUNCTION("SetWeatherForceState",              WorldstateFunctions::SetWeatherForceState),\
+    TES3MP_SCRIPT_FUNCTION("SetWeatherCurrent",                 WorldstateFunctions::SetWeatherCurrent),\
+    TES3MP_SCRIPT_FUNCTION("SetWeatherNext",                    WorldstateFunctions::SetWeatherNext),\
+    TES3MP_SCRIPT_FUNCTION("SetWeatherQueued",                  WorldstateFunctions::SetWeatherQueued),\
+    TES3MP_SCRIPT_FUNCTION("SetWeatherTransitionFactor",        WorldstateFunctions::SetWeatherTransitionFactor),\
     \
-    {"SetHour",                           WorldstateFunctions::SetHour},\
-    {"SetDay",                            WorldstateFunctions::SetDay},\
-    {"SetMonth",                          WorldstateFunctions::SetMonth},\
-    {"SetYear",                           WorldstateFunctions::SetYear},\
-    {"SetDaysPassed",                     WorldstateFunctions::SetDaysPassed},\
-    {"SetTimeScale",                      WorldstateFunctions::SetTimeScale},\
+    TES3MP_SCRIPT_FUNCTION("SetHour",                           WorldstateFunctions::SetHour),\
+    TES3MP_SCRIPT_FUNCTION("SetDay",                            WorldstateFunctions::SetDay),\
+    TES3MP_SCRIPT_FUNCTION("SetMonth",                          WorldstateFunctions::SetMonth),\
+    TES3MP_SCRIPT_FUNCTION("SetYear",                           WorldstateFunctions::SetYear),\
+    TES3MP_SCRIPT_FUNCTION("SetDaysPassed",                     WorldstateFunctions::SetDaysPassed),\
+    TES3MP_SCRIPT_FUNCTION("SetTimeScale",                      WorldstateFunctions::SetTimeScale),\
     \
-    {"SetPlayerCollisionState",           WorldstateFunctions::SetPlayerCollisionState},\
-    {"SetActorCollisionState",            WorldstateFunctions::SetActorCollisionState},\
-    {"SetPlacedObjectCollisionState",     WorldstateFunctions::SetPlacedObjectCollisionState},\
-    {"UseActorCollisionForPlacedObjects", WorldstateFunctions::UseActorCollisionForPlacedObjects},\
+    TES3MP_SCRIPT_FUNCTION("SetPlayerCollisionState",           WorldstateFunctions::SetPlayerCollisionState),\
+    TES3MP_SCRIPT_FUNCTION("SetActorCollisionState",            WorldstateFunctions::SetActorCollisionState),\
+    TES3MP_SCRIPT_FUNCTION("SetPlacedObjectCollisionState",     WorldstateFunctions::SetPlacedObjectCollisionState),\
+    TES3MP_SCRIPT_FUNCTION("UseActorCollisionForPlacedObjects", WorldstateFunctions::UseActorCollisionForPlacedObjects),\
     \
-    {"AddKill",                           WorldstateFunctions::AddKill},\
-    {"AddClientGlobalInteger",            WorldstateFunctions::AddClientGlobalInteger},\
-    {"AddClientGlobalFloat",              WorldstateFunctions::AddClientGlobalFloat},\
-    {"AddSynchronizedClientScriptId",     WorldstateFunctions::AddSynchronizedClientScriptId},\
-    {"AddSynchronizedClientGlobalId",     WorldstateFunctions::AddSynchronizedClientGlobalId},\
-    {"AddEnforcedCollisionRefId",         WorldstateFunctions::AddEnforcedCollisionRefId},\
-    {"AddCellToReset",                    WorldstateFunctions::AddCellToReset},\
-    {"AddDestinationOverride",            WorldstateFunctions::AddDestinationOverride},\
+    TES3MP_SCRIPT_FUNCTION("AddKill",                           WorldstateFunctions::AddKill),\
+    TES3MP_SCRIPT_FUNCTION("AddClientGlobalInteger",            WorldstateFunctions::AddClientGlobalInteger),\
+    TES3MP_SCRIPT_FUNCTION("AddClientGlobalFloat",              WorldstateFunctions::AddClientGlobalFloat),\
+    TES3MP_SCRIPT_FUNCTION("AddSynchronizedClientScriptId",     WorldstateFunctions::AddSynchronizedClientScriptId),\
+    TES3MP_SCRIPT_FUNCTION("AddSynchronizedClientGlobalId",     WorldstateFunctions::AddSynchronizedClientGlobalId),\
+    TES3MP_SCRIPT_FUNCTION("AddEnforcedCollisionRefId",         WorldstateFunctions::AddEnforcedCollisionRefId),\
+    TES3MP_SCRIPT_FUNCTION("AddCellToReset",                    WorldstateFunctions::AddCellToReset),\
+    TES3MP_SCRIPT_FUNCTION("AddDestinationOverride",            WorldstateFunctions::AddDestinationOverride),\
     \
-    {"ClearSynchronizedClientScriptIds",  WorldstateFunctions::ClearSynchronizedClientScriptIds},\
-    {"ClearSynchronizedClientGlobalIds",  WorldstateFunctions::ClearSynchronizedClientGlobalIds},\
-    {"ClearEnforcedCollisionRefIds",      WorldstateFunctions::ClearEnforcedCollisionRefIds},\
-    {"ClearCellsToReset",                 WorldstateFunctions::ClearCellsToReset},\
-    {"ClearDestinationOverrides",         WorldstateFunctions::ClearDestinationOverrides},\
+    TES3MP_SCRIPT_FUNCTION("ClearSynchronizedClientScriptIds",  WorldstateFunctions::ClearSynchronizedClientScriptIds),\
+    TES3MP_SCRIPT_FUNCTION("ClearSynchronizedClientGlobalIds",  WorldstateFunctions::ClearSynchronizedClientGlobalIds),\
+    TES3MP_SCRIPT_FUNCTION("ClearEnforcedCollisionRefIds",      WorldstateFunctions::ClearEnforcedCollisionRefIds),\
+    TES3MP_SCRIPT_FUNCTION("ClearCellsToReset",                 WorldstateFunctions::ClearCellsToReset),\
+    TES3MP_SCRIPT_FUNCTION("ClearDestinationOverrides",         WorldstateFunctions::ClearDestinationOverrides),\
     \
-    {"SaveMapTileImageFile",              WorldstateFunctions::SaveMapTileImageFile},\
-    {"LoadMapTileImageFile",              WorldstateFunctions::LoadMapTileImageFile},\
+    TES3MP_SCRIPT_FUNCTION("SaveMapTileImageFile",              WorldstateFunctions::SaveMapTileImageFile),\
+    TES3MP_SCRIPT_FUNCTION("LoadMapTileImageFile",              WorldstateFunctions::LoadMapTileImageFile),\
     \
-    {"SendClientScriptGlobal",            WorldstateFunctions::SendClientScriptGlobal},\
-    {"SendClientScriptSettings",          WorldstateFunctions::SendClientScriptSettings},\
-    {"SendWorldKillCount",                WorldstateFunctions::SendWorldKillCount},\
-    {"SendWorldMap",                      WorldstateFunctions::SendWorldMap},\
-    {"SendWorldTime",                     WorldstateFunctions::SendWorldTime},\
-    {"SendWorldWeather",                  WorldstateFunctions::SendWorldWeather},\
-    {"SendWorldCollisionOverride",        WorldstateFunctions::SendWorldCollisionOverride},\
-    {"SendCellReset",                     WorldstateFunctions::SendCellReset},\
-    {"SendWorldDestinationOverride",      WorldstateFunctions::SendWorldDestinationOverride},\
-    {"SendWorldRegionAuthority",          WorldstateFunctions::SendWorldRegionAuthority},\
+    TES3MP_SCRIPT_FUNCTION("SendClientScriptGlobal",            WorldstateFunctions::SendClientScriptGlobal),\
+    TES3MP_SCRIPT_FUNCTION("SendClientScriptSettings",          WorldstateFunctions::SendClientScriptSettings),\
+    TES3MP_SCRIPT_FUNCTION("SendWorldKillCount",                WorldstateFunctions::SendWorldKillCount),\
+    TES3MP_SCRIPT_FUNCTION("SendWorldMap",                      WorldstateFunctions::SendWorldMap),\
+    TES3MP_SCRIPT_FUNCTION("SendWorldTime",                     WorldstateFunctions::SendWorldTime),\
+    TES3MP_SCRIPT_FUNCTION("SendWorldWeather",                  WorldstateFunctions::SendWorldWeather),\
+    TES3MP_SCRIPT_FUNCTION("SendWorldCollisionOverride",        WorldstateFunctions::SendWorldCollisionOverride),\
+    TES3MP_SCRIPT_FUNCTION("SendCellReset",                     WorldstateFunctions::SendCellReset),\
+    TES3MP_SCRIPT_FUNCTION("SendWorldDestinationOverride",      WorldstateFunctions::SendWorldDestinationOverride),\
+    TES3MP_SCRIPT_FUNCTION("SendWorldRegionAuthority",          WorldstateFunctions::SendWorldRegionAuthority),\
     \
-    {"ReadLastWorldstate",                WorldstateFunctions::ReadLastWorldstate},\
-    {"CopyLastWorldstateToStore",         WorldstateFunctions::CopyLastWorldstateToStore}
+    TES3MP_SCRIPT_FUNCTION("ReadLastWorldstate",                WorldstateFunctions::ReadLastWorldstate),\
+    TES3MP_SCRIPT_FUNCTION("CopyLastWorldstateToStore",         WorldstateFunctions::CopyLastWorldstateToStore)
 
 class WorldstateFunctions
 {

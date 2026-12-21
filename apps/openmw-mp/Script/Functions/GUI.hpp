@@ -2,28 +2,28 @@
 #define OPENMW_GUIAPI_HPP
 
 #define GUIAPI \
-    {"MessageBox",                 GUIFunctions::_MessageBox},\
-    {"CustomMessageBox",           GUIFunctions::CustomMessageBox},\
-    {"InputDialog",                GUIFunctions::InputDialog},\
-    {"PasswordDialog",             GUIFunctions::PasswordDialog},\
-    {"ListBox",                    GUIFunctions::ListBox},\
+    TES3MP_SCRIPT_FUNCTION("MessageBox",                 GUIFunctions::_MessageBox),\
+    TES3MP_SCRIPT_FUNCTION("CustomMessageBox",           GUIFunctions::CustomMessageBox),\
+    TES3MP_SCRIPT_FUNCTION("InputDialog",                GUIFunctions::InputDialog),\
+    TES3MP_SCRIPT_FUNCTION("PasswordDialog",             GUIFunctions::PasswordDialog),\
+    TES3MP_SCRIPT_FUNCTION("ListBox",                    GUIFunctions::ListBox),\
     \
-    {"ClearQuickKeyChanges",       GUIFunctions::ClearQuickKeyChanges},\
+    TES3MP_SCRIPT_FUNCTION("ClearQuickKeyChanges",       GUIFunctions::ClearQuickKeyChanges),\
     \
-    {"GetQuickKeyChangesSize",     GUIFunctions::GetQuickKeyChangesSize},\
+    TES3MP_SCRIPT_FUNCTION("GetQuickKeyChangesSize",     GUIFunctions::GetQuickKeyChangesSize),\
     \
-    {"GetQuickKeySlot",            GUIFunctions::GetQuickKeySlot},\
-    {"GetQuickKeyType",            GUIFunctions::GetQuickKeyType},\
-    {"GetQuickKeyItemId",          GUIFunctions::GetQuickKeyItemId},\
+    TES3MP_SCRIPT_FUNCTION("GetQuickKeySlot",            GUIFunctions::GetQuickKeySlot),\
+    TES3MP_SCRIPT_FUNCTION("GetQuickKeyType",            GUIFunctions::GetQuickKeyType),\
+    TES3MP_SCRIPT_FUNCTION("GetQuickKeyItemId",          GUIFunctions::GetQuickKeyItemId),\
     \
-    {"AddQuickKey",                GUIFunctions::AddQuickKey},\
+    TES3MP_SCRIPT_FUNCTION("AddQuickKey",                GUIFunctions::AddQuickKey),\
     \
-    {"SendQuickKeyChanges",        GUIFunctions::SendQuickKeyChanges},\
+    TES3MP_SCRIPT_FUNCTION("SendQuickKeyChanges",        GUIFunctions::SendQuickKeyChanges),\
     \
-    {"SetMapVisibility",           GUIFunctions::SetMapVisibility},\
-    {"SetMapVisibilityAll",        GUIFunctions::SetMapVisibilityAll},\
+    TES3MP_SCRIPT_FUNCTION("SetMapVisibility",           GUIFunctions::SetMapVisibility),\
+    TES3MP_SCRIPT_FUNCTION("SetMapVisibilityAll",        GUIFunctions::SetMapVisibilityAll),\
     \
-    {"InitializeQuickKeyChanges",  GUIFunctions::InitializeQuickKeyChanges}
+    TES3MP_SCRIPT_FUNCTION("InitializeQuickKeyChanges",  GUIFunctions::InitializeQuickKeyChanges)
 
 class GUIFunctions
 {

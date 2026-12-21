@@ -2,17 +2,17 @@
 #define OPENMW_BOOKAPI_HPP
 
 #define BOOKAPI \
-    {"ClearBookChanges",       BookFunctions::ClearBookChanges},\
+    TES3MP_SCRIPT_FUNCTION("ClearBookChanges",       BookFunctions::ClearBookChanges),\
     \
-    {"GetBookChangesSize",     BookFunctions::GetBookChangesSize},\
+    TES3MP_SCRIPT_FUNCTION("GetBookChangesSize",     BookFunctions::GetBookChangesSize),\
     \
-    {"AddBook",                BookFunctions::AddBook},\
+    TES3MP_SCRIPT_FUNCTION("AddBook",                BookFunctions::AddBook),\
     \
-    {"GetBookId",              BookFunctions::GetBookId},\
+    TES3MP_SCRIPT_FUNCTION("GetBookId",              BookFunctions::GetBookId),\
     \
-    {"SendBookChanges",        BookFunctions::SendBookChanges},\
+    TES3MP_SCRIPT_FUNCTION("SendBookChanges",        BookFunctions::SendBookChanges),\
     \
-    {"InitializeBookChanges",  BookFunctions::InitializeBookChanges}
+    TES3MP_SCRIPT_FUNCTION("InitializeBookChanges",  BookFunctions::InitializeBookChanges)
 
 class BookFunctions
 {

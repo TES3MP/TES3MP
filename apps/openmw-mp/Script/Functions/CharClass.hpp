@@ -4,24 +4,24 @@
 #include "../Types.hpp"
 
 #define CHARCLASSAPI \
-    {"GetDefaultClass",        CharClassFunctions::GetDefaultClass},\
-    {"GetClassName",           CharClassFunctions::GetClassName},\
-    {"GetClassDesc",           CharClassFunctions::GetClassDesc},\
-    {"GetClassMajorAttribute", CharClassFunctions::GetClassMajorAttribute},\
-    {"GetClassSpecialization", CharClassFunctions::GetClassSpecialization},\
-    {"GetClassMajorSkill",     CharClassFunctions::GetClassMajorSkill},\
-    {"GetClassMinorSkill",     CharClassFunctions::GetClassMinorSkill},\
-    {"IsClassDefault",         CharClassFunctions::IsClassDefault},\
+    TES3MP_SCRIPT_FUNCTION("GetDefaultClass",        CharClassFunctions::GetDefaultClass),\
+    TES3MP_SCRIPT_FUNCTION("GetClassName",           CharClassFunctions::GetClassName),\
+    TES3MP_SCRIPT_FUNCTION("GetClassDesc",           CharClassFunctions::GetClassDesc),\
+    TES3MP_SCRIPT_FUNCTION("GetClassMajorAttribute", CharClassFunctions::GetClassMajorAttribute),\
+    TES3MP_SCRIPT_FUNCTION("GetClassSpecialization", CharClassFunctions::GetClassSpecialization),\
+    TES3MP_SCRIPT_FUNCTION("GetClassMajorSkill",     CharClassFunctions::GetClassMajorSkill),\
+    TES3MP_SCRIPT_FUNCTION("GetClassMinorSkill",     CharClassFunctions::GetClassMinorSkill),\
+    TES3MP_SCRIPT_FUNCTION("IsClassDefault",         CharClassFunctions::IsClassDefault),\
     \
-    {"SetDefaultClass",        CharClassFunctions::SetDefaultClass},\
-    {"SetClassName",           CharClassFunctions::SetClassName},\
-    {"SetClassDesc",           CharClassFunctions::SetClassDesc},\
-    {"SetClassMajorAttribute", CharClassFunctions::SetClassMajorAttribute},\
-    {"SetClassSpecialization", CharClassFunctions::SetClassSpecialization},\
-    {"SetClassMajorSkill",     CharClassFunctions::SetClassMajorSkill},\
-    {"SetClassMinorSkill",     CharClassFunctions::SetClassMinorSkill},\
+    TES3MP_SCRIPT_FUNCTION("SetDefaultClass",        CharClassFunctions::SetDefaultClass),\
+    TES3MP_SCRIPT_FUNCTION("SetClassName",           CharClassFunctions::SetClassName),\
+    TES3MP_SCRIPT_FUNCTION("SetClassDesc",           CharClassFunctions::SetClassDesc),\
+    TES3MP_SCRIPT_FUNCTION("SetClassMajorAttribute", CharClassFunctions::SetClassMajorAttribute),\
+    TES3MP_SCRIPT_FUNCTION("SetClassSpecialization", CharClassFunctions::SetClassSpecialization),\
+    TES3MP_SCRIPT_FUNCTION("SetClassMajorSkill",     CharClassFunctions::SetClassMajorSkill),\
+    TES3MP_SCRIPT_FUNCTION("SetClassMinorSkill",     CharClassFunctions::SetClassMinorSkill),\
     \
-    {"SendClass",              CharClassFunctions::SendClass}
+    TES3MP_SCRIPT_FUNCTION("SendClass",              CharClassFunctions::SendClass)
 
 
 class CharClassFunctions

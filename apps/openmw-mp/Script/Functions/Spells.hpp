@@ -2,50 +2,50 @@
 #define OPENMW_SPELLAPI_HPP
 
 #define SPELLAPI \
-    {"ClearSpellbookChanges",            SpellFunctions::ClearSpellbookChanges},\
-    {"ClearSpellsActiveChanges",         SpellFunctions::ClearSpellsActiveChanges},\
-    {"ClearCooldownChanges",             SpellFunctions::ClearCooldownChanges},\
+    TES3MP_SCRIPT_FUNCTION("ClearSpellbookChanges",            SpellFunctions::ClearSpellbookChanges),\
+    TES3MP_SCRIPT_FUNCTION("ClearSpellsActiveChanges",         SpellFunctions::ClearSpellsActiveChanges),\
+    TES3MP_SCRIPT_FUNCTION("ClearCooldownChanges",             SpellFunctions::ClearCooldownChanges),\
     \
-    {"GetSpellbookChangesSize",          SpellFunctions::GetSpellbookChangesSize},\
-    {"GetSpellbookChangesAction",        SpellFunctions::GetSpellbookChangesAction},\
-    {"GetSpellsActiveChangesSize",       SpellFunctions::GetSpellsActiveChangesSize},\
-    {"GetSpellsActiveChangesAction",     SpellFunctions::GetSpellsActiveChangesAction},\
-    {"GetCooldownChangesSize",           SpellFunctions::GetCooldownChangesSize},\
+    TES3MP_SCRIPT_FUNCTION("GetSpellbookChangesSize",          SpellFunctions::GetSpellbookChangesSize),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellbookChangesAction",        SpellFunctions::GetSpellbookChangesAction),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellsActiveChangesSize",       SpellFunctions::GetSpellsActiveChangesSize),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellsActiveChangesAction",     SpellFunctions::GetSpellsActiveChangesAction),\
+    TES3MP_SCRIPT_FUNCTION("GetCooldownChangesSize",           SpellFunctions::GetCooldownChangesSize),\
     \
-    {"SetSpellbookChangesAction",        SpellFunctions::SetSpellbookChangesAction},\
-    {"SetSpellsActiveChangesAction",     SpellFunctions::SetSpellsActiveChangesAction},\
+    TES3MP_SCRIPT_FUNCTION("SetSpellbookChangesAction",        SpellFunctions::SetSpellbookChangesAction),\
+    TES3MP_SCRIPT_FUNCTION("SetSpellsActiveChangesAction",     SpellFunctions::SetSpellsActiveChangesAction),\
     \
-    {"AddSpell",                         SpellFunctions::AddSpell},\
-    {"AddSpellActive",                   SpellFunctions::AddSpellActive},\
-    {"AddSpellActiveEffect",             SpellFunctions::AddSpellActiveEffect},\
-    {"AddCooldownSpell",                 SpellFunctions::AddCooldownSpell},\
+    TES3MP_SCRIPT_FUNCTION("AddSpell",                         SpellFunctions::AddSpell),\
+    TES3MP_SCRIPT_FUNCTION("AddSpellActive",                   SpellFunctions::AddSpellActive),\
+    TES3MP_SCRIPT_FUNCTION("AddSpellActiveEffect",             SpellFunctions::AddSpellActiveEffect),\
+    TES3MP_SCRIPT_FUNCTION("AddCooldownSpell",                 SpellFunctions::AddCooldownSpell),\
     \
-    {"GetSpellId",                       SpellFunctions::GetSpellId},\
-    {"GetSpellsActiveId",                SpellFunctions::GetSpellsActiveId},\
-    {"GetSpellsActiveDisplayName",       SpellFunctions::GetSpellsActiveDisplayName},\
-    {"GetSpellsActiveStackingState",     SpellFunctions::GetSpellsActiveStackingState},\
-    {"GetSpellsActiveEffectCount",       SpellFunctions::GetSpellsActiveEffectCount},\
-    {"GetSpellsActiveEffectId",          SpellFunctions::GetSpellsActiveEffectId},\
-    {"GetSpellsActiveEffectArg",         SpellFunctions::GetSpellsActiveEffectArg},\
-    {"GetSpellsActiveEffectMagnitude",   SpellFunctions::GetSpellsActiveEffectMagnitude},\
-    {"GetSpellsActiveEffectDuration",    SpellFunctions::GetSpellsActiveEffectDuration},\
-    {"GetSpellsActiveEffectTimeLeft",    SpellFunctions::GetSpellsActiveEffectTimeLeft},\
+    TES3MP_SCRIPT_FUNCTION("GetSpellId",                       SpellFunctions::GetSpellId),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellsActiveId",                SpellFunctions::GetSpellsActiveId),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellsActiveDisplayName",       SpellFunctions::GetSpellsActiveDisplayName),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellsActiveStackingState",     SpellFunctions::GetSpellsActiveStackingState),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellsActiveEffectCount",       SpellFunctions::GetSpellsActiveEffectCount),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellsActiveEffectId",          SpellFunctions::GetSpellsActiveEffectId),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellsActiveEffectArg",         SpellFunctions::GetSpellsActiveEffectArg),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellsActiveEffectMagnitude",   SpellFunctions::GetSpellsActiveEffectMagnitude),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellsActiveEffectDuration",    SpellFunctions::GetSpellsActiveEffectDuration),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellsActiveEffectTimeLeft",    SpellFunctions::GetSpellsActiveEffectTimeLeft),\
     \
-    {"DoesSpellsActiveHavePlayerCaster", SpellFunctions::DoesSpellsActiveHavePlayerCaster},\
-    {"GetSpellsActiveCasterPid",         SpellFunctions::GetSpellsActiveCasterPid},\
-    {"GetSpellsActiveCasterRefId",       SpellFunctions::GetSpellsActiveCasterRefId},\
-    {"GetSpellsActiveCasterRefNum",      SpellFunctions::GetSpellsActiveCasterRefNum},\
-    {"GetSpellsActiveCasterMpNum",       SpellFunctions::GetSpellsActiveCasterMpNum},\
+    TES3MP_SCRIPT_FUNCTION("DoesSpellsActiveHavePlayerCaster", SpellFunctions::DoesSpellsActiveHavePlayerCaster),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellsActiveCasterPid",         SpellFunctions::GetSpellsActiveCasterPid),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellsActiveCasterRefId",       SpellFunctions::GetSpellsActiveCasterRefId),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellsActiveCasterRefNum",      SpellFunctions::GetSpellsActiveCasterRefNum),\
+    TES3MP_SCRIPT_FUNCTION("GetSpellsActiveCasterMpNum",       SpellFunctions::GetSpellsActiveCasterMpNum),\
     \
-    {"GetCooldownSpellId",               SpellFunctions::GetCooldownSpellId},\
-    {"GetCooldownStartDay",              SpellFunctions::GetCooldownStartDay},\
-    {"GetCooldownStartHour",             SpellFunctions::GetCooldownStartHour},\
+    TES3MP_SCRIPT_FUNCTION("GetCooldownSpellId",               SpellFunctions::GetCooldownSpellId),\
+    TES3MP_SCRIPT_FUNCTION("GetCooldownStartDay",              SpellFunctions::GetCooldownStartDay),\
+    TES3MP_SCRIPT_FUNCTION("GetCooldownStartHour",             SpellFunctions::GetCooldownStartHour),\
     \
-    {"SendSpellbookChanges",             SpellFunctions::SendSpellbookChanges},\
-    {"SendSpellsActiveChanges",          SpellFunctions::SendSpellsActiveChanges},\
-    {"SendCooldownChanges",              SpellFunctions::SendCooldownChanges},\
+    TES3MP_SCRIPT_FUNCTION("SendSpellbookChanges",             SpellFunctions::SendSpellbookChanges),\
+    TES3MP_SCRIPT_FUNCTION("SendSpellsActiveChanges",          SpellFunctions::SendSpellsActiveChanges),\
+    TES3MP_SCRIPT_FUNCTION("SendCooldownChanges",              SpellFunctions::SendCooldownChanges),\
     \
-    {"InitializeSpellbookChanges",     SpellFunctions::InitializeSpellbookChanges}
+    TES3MP_SCRIPT_FUNCTION("InitializeSpellbookChanges",     SpellFunctions::InitializeSpellbookChanges)
 
 class SpellFunctions
 {

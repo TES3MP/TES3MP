@@ -4,9 +4,9 @@
 #include "../Types.hpp"
 
 #define CHATAPI \
-    {"SendMessage",       ChatFunctions::SendMessage},\
-    {"CleanChatForPid",   ChatFunctions::CleanChatForPid},\
-    {"CleanChat",         ChatFunctions::CleanChat}
+    TES3MP_SCRIPT_FUNCTION("SendMessage",       ChatFunctions::SendMessage),\
+    TES3MP_SCRIPT_FUNCTION("CleanChatForPid",   ChatFunctions::CleanChatForPid),\
+    TES3MP_SCRIPT_FUNCTION("CleanChat",         ChatFunctions::CleanChat)
 
 class ChatFunctions
 {

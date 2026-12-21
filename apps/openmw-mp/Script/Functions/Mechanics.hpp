@@ -4,44 +4,44 @@
 #include "../Types.hpp"
 
 #define MECHANICSAPI \
-    {"ClearAlliedPlayersForPlayer", MechanicsFunctions::ClearAlliedPlayersForPlayer},\
+    TES3MP_SCRIPT_FUNCTION("ClearAlliedPlayersForPlayer", MechanicsFunctions::ClearAlliedPlayersForPlayer),\
     \
-    {"GetMiscellaneousChangeType",  MechanicsFunctions::GetMiscellaneousChangeType},\
+    TES3MP_SCRIPT_FUNCTION("GetMiscellaneousChangeType",  MechanicsFunctions::GetMiscellaneousChangeType),\
     \
-    {"GetMarkCell",                 MechanicsFunctions::GetMarkCell},\
-    {"GetMarkPosX",                 MechanicsFunctions::GetMarkPosX},\
-    {"GetMarkPosY",                 MechanicsFunctions::GetMarkPosY},\
-    {"GetMarkPosZ",                 MechanicsFunctions::GetMarkPosZ},\
-    {"GetMarkRotX",                 MechanicsFunctions::GetMarkRotX},\
-    {"GetMarkRotZ",                 MechanicsFunctions::GetMarkRotZ},\
-    {"GetSelectedSpellId",          MechanicsFunctions::GetSelectedSpellId},\
+    TES3MP_SCRIPT_FUNCTION("GetMarkCell",                 MechanicsFunctions::GetMarkCell),\
+    TES3MP_SCRIPT_FUNCTION("GetMarkPosX",                 MechanicsFunctions::GetMarkPosX),\
+    TES3MP_SCRIPT_FUNCTION("GetMarkPosY",                 MechanicsFunctions::GetMarkPosY),\
+    TES3MP_SCRIPT_FUNCTION("GetMarkPosZ",                 MechanicsFunctions::GetMarkPosZ),\
+    TES3MP_SCRIPT_FUNCTION("GetMarkRotX",                 MechanicsFunctions::GetMarkRotX),\
+    TES3MP_SCRIPT_FUNCTION("GetMarkRotZ",                 MechanicsFunctions::GetMarkRotZ),\
+    TES3MP_SCRIPT_FUNCTION("GetSelectedSpellId",          MechanicsFunctions::GetSelectedSpellId),\
     \
-    {"DoesPlayerHavePlayerKiller",  MechanicsFunctions::DoesPlayerHavePlayerKiller},\
-    {"GetPlayerKillerPid",          MechanicsFunctions::GetPlayerKillerPid},\
-    {"GetPlayerKillerRefId",        MechanicsFunctions::GetPlayerKillerRefId},\
-    {"GetPlayerKillerRefNum",       MechanicsFunctions::GetPlayerKillerRefNum},\
-    {"GetPlayerKillerMpNum",        MechanicsFunctions::GetPlayerKillerMpNum},\
-    {"GetPlayerKillerName",         MechanicsFunctions::GetPlayerKillerName},\
+    TES3MP_SCRIPT_FUNCTION("DoesPlayerHavePlayerKiller",  MechanicsFunctions::DoesPlayerHavePlayerKiller),\
+    TES3MP_SCRIPT_FUNCTION("GetPlayerKillerPid",          MechanicsFunctions::GetPlayerKillerPid),\
+    TES3MP_SCRIPT_FUNCTION("GetPlayerKillerRefId",        MechanicsFunctions::GetPlayerKillerRefId),\
+    TES3MP_SCRIPT_FUNCTION("GetPlayerKillerRefNum",       MechanicsFunctions::GetPlayerKillerRefNum),\
+    TES3MP_SCRIPT_FUNCTION("GetPlayerKillerMpNum",        MechanicsFunctions::GetPlayerKillerMpNum),\
+    TES3MP_SCRIPT_FUNCTION("GetPlayerKillerName",         MechanicsFunctions::GetPlayerKillerName),\
     \
-    {"GetDrawState",                MechanicsFunctions::GetDrawState},\
-    {"GetSneakState",               MechanicsFunctions::GetSneakState},\
+    TES3MP_SCRIPT_FUNCTION("GetDrawState",                MechanicsFunctions::GetDrawState),\
+    TES3MP_SCRIPT_FUNCTION("GetSneakState",               MechanicsFunctions::GetSneakState),\
     \
-    {"SetMarkCell",                 MechanicsFunctions::SetMarkCell},\
-    {"SetMarkPos",                  MechanicsFunctions::SetMarkPos},\
-    {"SetMarkRot",                  MechanicsFunctions::SetMarkRot},\
-    {"SetSelectedSpellId",          MechanicsFunctions::SetSelectedSpellId},\
+    TES3MP_SCRIPT_FUNCTION("SetMarkCell",                 MechanicsFunctions::SetMarkCell),\
+    TES3MP_SCRIPT_FUNCTION("SetMarkPos",                  MechanicsFunctions::SetMarkPos),\
+    TES3MP_SCRIPT_FUNCTION("SetMarkRot",                  MechanicsFunctions::SetMarkRot),\
+    TES3MP_SCRIPT_FUNCTION("SetSelectedSpellId",          MechanicsFunctions::SetSelectedSpellId),\
     \
-    {"AddAlliedPlayerForPlayer",    MechanicsFunctions::AddAlliedPlayerForPlayer},\
+    TES3MP_SCRIPT_FUNCTION("AddAlliedPlayerForPlayer",    MechanicsFunctions::AddAlliedPlayerForPlayer),\
     \
-    {"SendMarkLocation",            MechanicsFunctions::SendMarkLocation},\
-    {"SendSelectedSpell",           MechanicsFunctions::SendSelectedSpell},\
-    {"SendAlliedPlayers",           MechanicsFunctions::SendAlliedPlayers},\
+    TES3MP_SCRIPT_FUNCTION("SendMarkLocation",            MechanicsFunctions::SendMarkLocation),\
+    TES3MP_SCRIPT_FUNCTION("SendSelectedSpell",           MechanicsFunctions::SendSelectedSpell),\
+    TES3MP_SCRIPT_FUNCTION("SendAlliedPlayers",           MechanicsFunctions::SendAlliedPlayers),\
     \
-    {"Jail",                        MechanicsFunctions::Jail},\
-    {"Resurrect",                   MechanicsFunctions::Resurrect},\
+    TES3MP_SCRIPT_FUNCTION("Jail",                        MechanicsFunctions::Jail),\
+    TES3MP_SCRIPT_FUNCTION("Resurrect",                   MechanicsFunctions::Resurrect),\
     \
-    {"GetDeathReason",              MechanicsFunctions::GetDeathReason},\
-    {"GetPlayerKillerRefNumIndex",  MechanicsFunctions::GetPlayerKillerRefNumIndex}
+    TES3MP_SCRIPT_FUNCTION("GetDeathReason",              MechanicsFunctions::GetDeathReason),\
+    TES3MP_SCRIPT_FUNCTION("GetPlayerKillerRefNumIndex",  MechanicsFunctions::GetPlayerKillerRefNumIndex)
 
 class MechanicsFunctions
 {

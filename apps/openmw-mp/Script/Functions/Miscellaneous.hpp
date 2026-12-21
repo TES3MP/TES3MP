@@ -4,14 +4,14 @@
 #include "../Types.hpp"
 
 #define MISCELLANEOUSAPI \
-    {"GenerateRandomString",        MiscellaneousFunctions::GenerateRandomString},\
+    TES3MP_SCRIPT_FUNCTION("GenerateRandomString",        MiscellaneousFunctions::GenerateRandomString),\
     \
-    {"GetSHA256Hash",               MiscellaneousFunctions::GetSHA256Hash},\
+    TES3MP_SCRIPT_FUNCTION("GetSHA256Hash",               MiscellaneousFunctions::GetSHA256Hash),\
     \
-    {"GetLastPlayerId",             MiscellaneousFunctions::GetLastPlayerId},\
+    TES3MP_SCRIPT_FUNCTION("GetLastPlayerId",             MiscellaneousFunctions::GetLastPlayerId),\
     \
-    {"GetCurrentMpNum",             MiscellaneousFunctions::GetCurrentMpNum},\
-    {"SetCurrentMpNum",             MiscellaneousFunctions::SetCurrentMpNum}
+    TES3MP_SCRIPT_FUNCTION("GetCurrentMpNum",             MiscellaneousFunctions::GetCurrentMpNum),\
+    TES3MP_SCRIPT_FUNCTION("SetCurrentMpNum",             MiscellaneousFunctions::SetCurrentMpNum)
 
 class MiscellaneousFunctions
 {

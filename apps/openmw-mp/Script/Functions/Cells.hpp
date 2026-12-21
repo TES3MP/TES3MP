@@ -4,23 +4,23 @@
 #include "../Types.hpp"
 
 #define CELLAPI \
-    {"GetCellStateChangesSize", CellFunctions::GetCellStateChangesSize},\
+    TES3MP_SCRIPT_FUNCTION("GetCellStateChangesSize", CellFunctions::GetCellStateChangesSize),\
     \
-    {"GetCellStateType",        CellFunctions::GetCellStateType},\
-    {"GetCellStateDescription", CellFunctions::GetCellStateDescription},\
+    TES3MP_SCRIPT_FUNCTION("GetCellStateType",        CellFunctions::GetCellStateType),\
+    TES3MP_SCRIPT_FUNCTION("GetCellStateDescription", CellFunctions::GetCellStateDescription),\
     \
-    {"GetCell",                 CellFunctions::GetCell},\
-    {"GetExteriorX",            CellFunctions::GetExteriorX},\
-    {"GetExteriorY",            CellFunctions::GetExteriorY},\
-    {"IsInExterior",            CellFunctions::IsInExterior},\
+    TES3MP_SCRIPT_FUNCTION("GetCell",                 CellFunctions::GetCell),\
+    TES3MP_SCRIPT_FUNCTION("GetExteriorX",            CellFunctions::GetExteriorX),\
+    TES3MP_SCRIPT_FUNCTION("GetExteriorY",            CellFunctions::GetExteriorY),\
+    TES3MP_SCRIPT_FUNCTION("IsInExterior",            CellFunctions::IsInExterior),\
     \
-    {"GetRegion",               CellFunctions::GetRegion},\
-    {"IsChangingRegion",        CellFunctions::IsChangingRegion},\
+    TES3MP_SCRIPT_FUNCTION("GetRegion",               CellFunctions::GetRegion),\
+    TES3MP_SCRIPT_FUNCTION("IsChangingRegion",        CellFunctions::IsChangingRegion),\
     \
-    {"SetCell",                 CellFunctions::SetCell},\
-    {"SetExteriorCell",         CellFunctions::SetExteriorCell},\
+    TES3MP_SCRIPT_FUNCTION("SetCell",                 CellFunctions::SetCell),\
+    TES3MP_SCRIPT_FUNCTION("SetExteriorCell",         CellFunctions::SetExteriorCell),\
     \
-    {"SendCell",                CellFunctions::SendCell}
+    TES3MP_SCRIPT_FUNCTION("SendCell",                CellFunctions::SendCell)
 
 
 class CellFunctions

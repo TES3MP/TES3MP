@@ -4,17 +4,17 @@
 #include "../Types.hpp"
 
 #define SHAPESHIFTAPI \
-    {"GetScale",                    ShapeshiftFunctions::GetScale},\
-    {"IsWerewolf",                  ShapeshiftFunctions::IsWerewolf},\
-    {"GetCreatureRefId",            ShapeshiftFunctions::GetCreatureRefId},\
-    {"GetCreatureNameDisplayState", ShapeshiftFunctions::GetCreatureNameDisplayState},\
+    TES3MP_SCRIPT_FUNCTION("GetScale",                    ShapeshiftFunctions::GetScale),\
+    TES3MP_SCRIPT_FUNCTION("IsWerewolf",                  ShapeshiftFunctions::IsWerewolf),\
+    TES3MP_SCRIPT_FUNCTION("GetCreatureRefId",            ShapeshiftFunctions::GetCreatureRefId),\
+    TES3MP_SCRIPT_FUNCTION("GetCreatureNameDisplayState", ShapeshiftFunctions::GetCreatureNameDisplayState),\
     \
-    {"SetScale",                    ShapeshiftFunctions::SetScale},\
-    {"SetWerewolfState",            ShapeshiftFunctions::SetWerewolfState},\
-    {"SetCreatureRefId",            ShapeshiftFunctions::SetCreatureRefId},\
-    {"SetCreatureNameDisplayState", ShapeshiftFunctions::SetCreatureNameDisplayState},\
+    TES3MP_SCRIPT_FUNCTION("SetScale",                    ShapeshiftFunctions::SetScale),\
+    TES3MP_SCRIPT_FUNCTION("SetWerewolfState",            ShapeshiftFunctions::SetWerewolfState),\
+    TES3MP_SCRIPT_FUNCTION("SetCreatureRefId",            ShapeshiftFunctions::SetCreatureRefId),\
+    TES3MP_SCRIPT_FUNCTION("SetCreatureNameDisplayState", ShapeshiftFunctions::SetCreatureNameDisplayState),\
     \
-    {"SendShapeshift",              ShapeshiftFunctions::SendShapeshift}
+    TES3MP_SCRIPT_FUNCTION("SendShapeshift",              ShapeshiftFunctions::SendShapeshift)
 
 class ShapeshiftFunctions
 {

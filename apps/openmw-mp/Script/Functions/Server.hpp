@@ -4,46 +4,46 @@
 #include "../Types.hpp"
 
 #define SERVERAPI \
-    {"LogMessage",                      ServerFunctions::LogMessage},\
-    {"LogAppend",                       ServerFunctions::LogAppend},\
+    TES3MP_SCRIPT_FUNCTION("LogMessage",                      ServerFunctions::LogMessage),\
+    TES3MP_SCRIPT_FUNCTION("LogAppend",                       ServerFunctions::LogAppend),\
     \
-    {"StopServer",                      ServerFunctions::StopServer},\
+    TES3MP_SCRIPT_FUNCTION("StopServer",                      ServerFunctions::StopServer),\
     \
-    {"Kick",                            ServerFunctions::Kick},\
-    {"BanAddress",                      ServerFunctions::BanAddress},\
-    {"UnbanAddress",                    ServerFunctions::UnbanAddress},\
+    TES3MP_SCRIPT_FUNCTION("Kick",                            ServerFunctions::Kick),\
+    TES3MP_SCRIPT_FUNCTION("BanAddress",                      ServerFunctions::BanAddress),\
+    TES3MP_SCRIPT_FUNCTION("UnbanAddress",                    ServerFunctions::UnbanAddress),\
     \
-    {"DoesFilePathExist",               ServerFunctions::DoesFilePathExist},\
-    {"GetCaseInsensitiveFilename",      ServerFunctions::GetCaseInsensitiveFilename},\
-    {"GetDataPath",                     ServerFunctions::GetDataPath},\
-    {"GetMillisecondsSinceServerStart", ServerFunctions::GetMillisecondsSinceServerStart},\
-    {"GetOperatingSystemType",          ServerFunctions::GetOperatingSystemType},\
-    {"GetArchitectureType",             ServerFunctions::GetArchitectureType},\
-    {"GetServerVersion",                ServerFunctions::GetServerVersion},\
-    {"GetProtocolVersion",              ServerFunctions::GetProtocolVersion},\
-    {"GetAvgPing",                      ServerFunctions::GetAvgPing},\
-    {"GetIP",                           ServerFunctions::GetIP},\
-    {"GetMaxPlayers",                   ServerFunctions::GetMaxPlayers},\
-    {"GetPort",                         ServerFunctions::GetPort},\
-    {"HasPassword",                     ServerFunctions::HasPassword},\
-    {"GetDataFileEnforcementState",     ServerFunctions::GetDataFileEnforcementState},\
-    {"GetScriptErrorIgnoringState",     ServerFunctions::GetScriptErrorIgnoringState},\
+    TES3MP_SCRIPT_FUNCTION("DoesFilePathExist",               ServerFunctions::DoesFilePathExist),\
+    TES3MP_SCRIPT_FUNCTION("GetCaseInsensitiveFilename",      ServerFunctions::GetCaseInsensitiveFilename),\
+    TES3MP_SCRIPT_FUNCTION("GetDataPath",                     ServerFunctions::GetDataPath),\
+    TES3MP_SCRIPT_FUNCTION("GetMillisecondsSinceServerStart", ServerFunctions::GetMillisecondsSinceServerStart),\
+    TES3MP_SCRIPT_FUNCTION("GetOperatingSystemType",          ServerFunctions::GetOperatingSystemType),\
+    TES3MP_SCRIPT_FUNCTION("GetArchitectureType",             ServerFunctions::GetArchitectureType),\
+    TES3MP_SCRIPT_FUNCTION("GetServerVersion",                ServerFunctions::GetServerVersion),\
+    TES3MP_SCRIPT_FUNCTION("GetProtocolVersion",              ServerFunctions::GetProtocolVersion),\
+    TES3MP_SCRIPT_FUNCTION("GetAvgPing",                      ServerFunctions::GetAvgPing),\
+    TES3MP_SCRIPT_FUNCTION("GetIP",                           ServerFunctions::GetIP),\
+    TES3MP_SCRIPT_FUNCTION("GetMaxPlayers",                   ServerFunctions::GetMaxPlayers),\
+    TES3MP_SCRIPT_FUNCTION("GetPort",                         ServerFunctions::GetPort),\
+    TES3MP_SCRIPT_FUNCTION("HasPassword",                     ServerFunctions::HasPassword),\
+    TES3MP_SCRIPT_FUNCTION("GetDataFileEnforcementState",     ServerFunctions::GetDataFileEnforcementState),\
+    TES3MP_SCRIPT_FUNCTION("GetScriptErrorIgnoringState",     ServerFunctions::GetScriptErrorIgnoringState),\
     \
-    {"SetGameMode",                     ServerFunctions::SetGameMode},\
-    {"SetHostname",                     ServerFunctions::SetHostname},\
-    {"SetServerPassword",               ServerFunctions::SetServerPassword},\
-    {"SetDataFileEnforcementState",     ServerFunctions::SetDataFileEnforcementState},\
-    {"SetScriptErrorIgnoringState",     ServerFunctions::SetScriptErrorIgnoringState},\
-    {"SetRuleString",                   ServerFunctions::SetRuleString},\
-    {"SetRuleValue",                    ServerFunctions::SetRuleValue},\
+    TES3MP_SCRIPT_FUNCTION("SetGameMode",                     ServerFunctions::SetGameMode),\
+    TES3MP_SCRIPT_FUNCTION("SetHostname",                     ServerFunctions::SetHostname),\
+    TES3MP_SCRIPT_FUNCTION("SetServerPassword",               ServerFunctions::SetServerPassword),\
+    TES3MP_SCRIPT_FUNCTION("SetDataFileEnforcementState",     ServerFunctions::SetDataFileEnforcementState),\
+    TES3MP_SCRIPT_FUNCTION("SetScriptErrorIgnoringState",     ServerFunctions::SetScriptErrorIgnoringState),\
+    TES3MP_SCRIPT_FUNCTION("SetRuleString",                   ServerFunctions::SetRuleString),\
+    TES3MP_SCRIPT_FUNCTION("SetRuleValue",                    ServerFunctions::SetRuleValue),\
     \
-    {"AddDataFileRequirement",          ServerFunctions::AddDataFileRequirement},\
+    TES3MP_SCRIPT_FUNCTION("AddDataFileRequirement",          ServerFunctions::AddDataFileRequirement),\
     \
-    {"DoesFileExist",                   ServerFunctions::DoesFileExist},\
-    {"GetModDir",                       ServerFunctions::GetModDir},\
-    {"GetPluginEnforcementState",       ServerFunctions::GetPluginEnforcementState},\
-    {"SetPluginEnforcementState",       ServerFunctions::SetPluginEnforcementState},\
-    {"AddPluginHash",                   ServerFunctions::AddPluginHash}
+    TES3MP_SCRIPT_FUNCTION("DoesFileExist",                   ServerFunctions::DoesFileExist),\
+    TES3MP_SCRIPT_FUNCTION("GetModDir",                       ServerFunctions::GetModDir),\
+    TES3MP_SCRIPT_FUNCTION("GetPluginEnforcementState",       ServerFunctions::GetPluginEnforcementState),\
+    TES3MP_SCRIPT_FUNCTION("SetPluginEnforcementState",       ServerFunctions::SetPluginEnforcementState),\
+    TES3MP_SCRIPT_FUNCTION("AddPluginHash",                   ServerFunctions::AddPluginHash)
 
 class ServerFunctions
 {

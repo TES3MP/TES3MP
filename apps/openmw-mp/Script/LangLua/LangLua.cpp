@@ -78,13 +78,13 @@ struct LuaFunctionDispatcher<0, FunctionIndex> {
         // Retrieve function data
         constexpr ScriptFunctionData const& functionData = ScriptFunctions::functions[FunctionIndex];
         // Call the C++ function using reinterpret_cast
-        return reinterpret_cast<FunctionEllipsis<ReturnType>>(functionData.func.addr)(std::forward<Args>(args)...);
+        return reinterpret_cast<FunctionEllipsis<ReturnType>>(ScriptFunctions::GetFunctionAddress(functionData))(std::forward<Args>(args)...);
     }
 };
 
 // Lua function wrapper for functions returning 'void'
 template <unsigned int FunctionIndex>
-static typename std::enable_if<ScriptFunctions::functions[FunctionIndex].func.ret == 'v', int>::type LuaFunctionWrapper(lua_State* lua) noexcept {
+static typename std::enable_if<ScriptFunctions::functions[FunctionIndex].func.ret == 'v', int>::type LuaFunctionWrapper(lua_State* lua) {
     // Dispatch the Lua function
     LuaFunctionDispatcher<ScriptFunctions::functions[FunctionIndex].func.numargs, FunctionIndex>::template Dispatch<void>(std::forward<lua_State*>(lua));
     return 0;
@@ -92,7 +92,7 @@ static typename std::enable_if<ScriptFunctions::functions[FunctionIndex].func.re
 
 // Lua function wrapper for functions with non-void return types
 template <unsigned int FunctionIndex>
-static typename std::enable_if<ScriptFunctions::functions[FunctionIndex].func.ret != 'v', int>::type LuaFunctionWrapper(lua_State* lua) noexcept {
+static typename std::enable_if<ScriptFunctions::functions[FunctionIndex].func.ret != 'v', int>::type LuaFunctionWrapper(lua_State* lua) {
     // Dispatch the Lua function
     auto result = LuaFunctionDispatcher<ScriptFunctions::functions[FunctionIndex].func.numargs, FunctionIndex>::template Dispatch<
         typename CharType<ScriptFunctions::functions[FunctionIndex].func.ret>::type>(std::forward<lua_State*>(lua));

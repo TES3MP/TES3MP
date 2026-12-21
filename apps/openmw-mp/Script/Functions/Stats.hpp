@@ -2,84 +2,84 @@
 #define OPENMW_STATAPI_HPP
 
 #define STATAPI \
-    {"GetAttributeCount",       StatsFunctions::GetAttributeCount},\
-    {"GetSkillCount",           StatsFunctions::GetSkillCount},\
-    {"GetAttributeId",          StatsFunctions::GetAttributeId},\
-    {"GetSkillId",              StatsFunctions::GetSkillId},\
-    {"GetAttributeName",        StatsFunctions::GetAttributeName},\
-    {"GetSkillName",            StatsFunctions::GetSkillName},\
+    TES3MP_SCRIPT_FUNCTION("GetAttributeCount",       StatsFunctions::GetAttributeCount),\
+    TES3MP_SCRIPT_FUNCTION("GetSkillCount",           StatsFunctions::GetSkillCount),\
+    TES3MP_SCRIPT_FUNCTION("GetAttributeId",          StatsFunctions::GetAttributeId),\
+    TES3MP_SCRIPT_FUNCTION("GetSkillId",              StatsFunctions::GetSkillId),\
+    TES3MP_SCRIPT_FUNCTION("GetAttributeName",        StatsFunctions::GetAttributeName),\
+    TES3MP_SCRIPT_FUNCTION("GetSkillName",            StatsFunctions::GetSkillName),\
     \
-    {"GetName",                 StatsFunctions::GetName},\
-    {"GetRace",                 StatsFunctions::GetRace},\
-    {"GetHead",                 StatsFunctions::GetHead},\
-    {"GetHair",                 StatsFunctions::GetHairstyle},\
-    {"GetIsMale",               StatsFunctions::GetIsMale},\
-    {"GetModel",                StatsFunctions::GetModel},\
-    {"GetBirthsign",            StatsFunctions::GetBirthsign},\
+    TES3MP_SCRIPT_FUNCTION("GetName",                 StatsFunctions::GetName),\
+    TES3MP_SCRIPT_FUNCTION("GetRace",                 StatsFunctions::GetRace),\
+    TES3MP_SCRIPT_FUNCTION("GetHead",                 StatsFunctions::GetHead),\
+    TES3MP_SCRIPT_FUNCTION("GetHair",                 StatsFunctions::GetHairstyle),\
+    TES3MP_SCRIPT_FUNCTION("GetIsMale",               StatsFunctions::GetIsMale),\
+    TES3MP_SCRIPT_FUNCTION("GetModel",                StatsFunctions::GetModel),\
+    TES3MP_SCRIPT_FUNCTION("GetBirthsign",            StatsFunctions::GetBirthsign),\
     \
-    {"GetLevel",                StatsFunctions::GetLevel},\
-    {"GetLevelProgress",        StatsFunctions::GetLevelProgress},\
+    TES3MP_SCRIPT_FUNCTION("GetLevel",                StatsFunctions::GetLevel),\
+    TES3MP_SCRIPT_FUNCTION("GetLevelProgress",        StatsFunctions::GetLevelProgress),\
     \
-    {"GetHealthBase",           StatsFunctions::GetHealthBase},\
-    {"GetHealthCurrent",        StatsFunctions::GetHealthCurrent},\
+    TES3MP_SCRIPT_FUNCTION("GetHealthBase",           StatsFunctions::GetHealthBase),\
+    TES3MP_SCRIPT_FUNCTION("GetHealthCurrent",        StatsFunctions::GetHealthCurrent),\
     \
-    {"GetMagickaBase",          StatsFunctions::GetMagickaBase},\
-    {"GetMagickaCurrent",       StatsFunctions::GetMagickaCurrent},\
+    TES3MP_SCRIPT_FUNCTION("GetMagickaBase",          StatsFunctions::GetMagickaBase),\
+    TES3MP_SCRIPT_FUNCTION("GetMagickaCurrent",       StatsFunctions::GetMagickaCurrent),\
     \
-    {"GetFatigueBase",          StatsFunctions::GetFatigueBase},\
-    {"GetFatigueCurrent",       StatsFunctions::GetFatigueCurrent},\
+    TES3MP_SCRIPT_FUNCTION("GetFatigueBase",          StatsFunctions::GetFatigueBase),\
+    TES3MP_SCRIPT_FUNCTION("GetFatigueCurrent",       StatsFunctions::GetFatigueCurrent),\
     \
-    {"GetAttributeBase",        StatsFunctions::GetAttributeBase},\
-    {"GetAttributeModifier",    StatsFunctions::GetAttributeModifier},\
-    {"GetAttributeDamage",      StatsFunctions::GetAttributeDamage},\
+    TES3MP_SCRIPT_FUNCTION("GetAttributeBase",        StatsFunctions::GetAttributeBase),\
+    TES3MP_SCRIPT_FUNCTION("GetAttributeModifier",    StatsFunctions::GetAttributeModifier),\
+    TES3MP_SCRIPT_FUNCTION("GetAttributeDamage",      StatsFunctions::GetAttributeDamage),\
     \
-    {"GetSkillBase",            StatsFunctions::GetSkillBase},\
-    {"GetSkillModifier",        StatsFunctions::GetSkillModifier},\
-    {"GetSkillDamage",          StatsFunctions::GetSkillDamage},\
-    {"GetSkillProgress",        StatsFunctions::GetSkillProgress},\
-    {"GetSkillIncrease",        StatsFunctions::GetSkillIncrease},\
+    TES3MP_SCRIPT_FUNCTION("GetSkillBase",            StatsFunctions::GetSkillBase),\
+    TES3MP_SCRIPT_FUNCTION("GetSkillModifier",        StatsFunctions::GetSkillModifier),\
+    TES3MP_SCRIPT_FUNCTION("GetSkillDamage",          StatsFunctions::GetSkillDamage),\
+    TES3MP_SCRIPT_FUNCTION("GetSkillProgress",        StatsFunctions::GetSkillProgress),\
+    TES3MP_SCRIPT_FUNCTION("GetSkillIncrease",        StatsFunctions::GetSkillIncrease),\
     \
-    {"GetBounty",               StatsFunctions::GetBounty},\
+    TES3MP_SCRIPT_FUNCTION("GetBounty",               StatsFunctions::GetBounty),\
     \
-    {"SetName",                 StatsFunctions::SetName},\
-    {"SetRace",                 StatsFunctions::SetRace},\
-    {"SetHead",                 StatsFunctions::SetHead},\
-    {"SetHair",                 StatsFunctions::SetHairstyle},\
-    {"SetIsMale",               StatsFunctions::SetIsMale},\
-    {"SetModel",                StatsFunctions::SetModel},\
-    {"SetBirthsign",            StatsFunctions::SetBirthsign},\
-    {"SetResetStats",           StatsFunctions::SetResetStats},\
+    TES3MP_SCRIPT_FUNCTION("SetName",                 StatsFunctions::SetName),\
+    TES3MP_SCRIPT_FUNCTION("SetRace",                 StatsFunctions::SetRace),\
+    TES3MP_SCRIPT_FUNCTION("SetHead",                 StatsFunctions::SetHead),\
+    TES3MP_SCRIPT_FUNCTION("SetHair",                 StatsFunctions::SetHairstyle),\
+    TES3MP_SCRIPT_FUNCTION("SetIsMale",               StatsFunctions::SetIsMale),\
+    TES3MP_SCRIPT_FUNCTION("SetModel",                StatsFunctions::SetModel),\
+    TES3MP_SCRIPT_FUNCTION("SetBirthsign",            StatsFunctions::SetBirthsign),\
+    TES3MP_SCRIPT_FUNCTION("SetResetStats",           StatsFunctions::SetResetStats),\
     \
-    {"SetLevel",                StatsFunctions::SetLevel},\
-    {"SetLevelProgress",        StatsFunctions::SetLevelProgress},\
+    TES3MP_SCRIPT_FUNCTION("SetLevel",                StatsFunctions::SetLevel),\
+    TES3MP_SCRIPT_FUNCTION("SetLevelProgress",        StatsFunctions::SetLevelProgress),\
     \
-    {"SetHealthBase",           StatsFunctions::SetHealthBase},\
-    {"SetHealthCurrent",        StatsFunctions::SetHealthCurrent},\
-    {"SetMagickaBase",          StatsFunctions::SetMagickaBase},\
-    {"SetMagickaCurrent",       StatsFunctions::SetMagickaCurrent},\
-    {"SetFatigueBase",          StatsFunctions::SetFatigueBase},\
-    {"SetFatigueCurrent",       StatsFunctions::SetFatigueCurrent},\
+    TES3MP_SCRIPT_FUNCTION("SetHealthBase",           StatsFunctions::SetHealthBase),\
+    TES3MP_SCRIPT_FUNCTION("SetHealthCurrent",        StatsFunctions::SetHealthCurrent),\
+    TES3MP_SCRIPT_FUNCTION("SetMagickaBase",          StatsFunctions::SetMagickaBase),\
+    TES3MP_SCRIPT_FUNCTION("SetMagickaCurrent",       StatsFunctions::SetMagickaCurrent),\
+    TES3MP_SCRIPT_FUNCTION("SetFatigueBase",          StatsFunctions::SetFatigueBase),\
+    TES3MP_SCRIPT_FUNCTION("SetFatigueCurrent",       StatsFunctions::SetFatigueCurrent),\
     \
-    {"SetAttributeBase",        StatsFunctions::SetAttributeBase},\
-    {"ClearAttributeModifier",  StatsFunctions::ClearAttributeModifier},\
-    {"SetAttributeDamage",      StatsFunctions::SetAttributeDamage},\
+    TES3MP_SCRIPT_FUNCTION("SetAttributeBase",        StatsFunctions::SetAttributeBase),\
+    TES3MP_SCRIPT_FUNCTION("ClearAttributeModifier",  StatsFunctions::ClearAttributeModifier),\
+    TES3MP_SCRIPT_FUNCTION("SetAttributeDamage",      StatsFunctions::SetAttributeDamage),\
     \
-    {"SetSkillBase",            StatsFunctions::SetSkillBase},\
-    {"ClearSkillModifier",      StatsFunctions::ClearSkillModifier},\
-    {"SetSkillDamage",          StatsFunctions::SetSkillDamage},\
-    {"SetSkillProgress",        StatsFunctions::SetSkillProgress},\
-    {"SetSkillIncrease",        StatsFunctions::SetSkillIncrease},\
+    TES3MP_SCRIPT_FUNCTION("SetSkillBase",            StatsFunctions::SetSkillBase),\
+    TES3MP_SCRIPT_FUNCTION("ClearSkillModifier",      StatsFunctions::ClearSkillModifier),\
+    TES3MP_SCRIPT_FUNCTION("SetSkillDamage",          StatsFunctions::SetSkillDamage),\
+    TES3MP_SCRIPT_FUNCTION("SetSkillProgress",        StatsFunctions::SetSkillProgress),\
+    TES3MP_SCRIPT_FUNCTION("SetSkillIncrease",        StatsFunctions::SetSkillIncrease),\
     \
-    {"SetBounty",               StatsFunctions::SetBounty},\
-    {"SetCharGenStage",         StatsFunctions::SetCharGenStage},\
+    TES3MP_SCRIPT_FUNCTION("SetBounty",               StatsFunctions::SetBounty),\
+    TES3MP_SCRIPT_FUNCTION("SetCharGenStage",         StatsFunctions::SetCharGenStage),\
     \
-    {"SendBaseInfo",            StatsFunctions::SendBaseInfo},\
+    TES3MP_SCRIPT_FUNCTION("SendBaseInfo",            StatsFunctions::SendBaseInfo),\
     \
-    {"SendStatsDynamic",        StatsFunctions::SendStatsDynamic},\
-    {"SendAttributes",          StatsFunctions::SendAttributes},\
-    {"SendSkills",              StatsFunctions::SendSkills},\
-    {"SendLevel",               StatsFunctions::SendLevel},\
-    {"SendBounty",              StatsFunctions::SendBounty}
+    TES3MP_SCRIPT_FUNCTION("SendStatsDynamic",        StatsFunctions::SendStatsDynamic),\
+    TES3MP_SCRIPT_FUNCTION("SendAttributes",          StatsFunctions::SendAttributes),\
+    TES3MP_SCRIPT_FUNCTION("SendSkills",              StatsFunctions::SendSkills),\
+    TES3MP_SCRIPT_FUNCTION("SendLevel",               StatsFunctions::SendLevel),\
+    TES3MP_SCRIPT_FUNCTION("SendBounty",              StatsFunctions::SendBounty)
 
 class StatsFunctions
 {

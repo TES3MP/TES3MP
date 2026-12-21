@@ -117,40 +117,63 @@ public:
     static bool IsTimerElapsed(int timerId) noexcept;
 
 
+    /*
+        Start of tes3mp change
+
+        The list of script functions is written once, as TES3MP_SCRIPT_FUNCTION(name, function)
+        entries, so that it can be expanded both into the constexpr table of function metadata and
+        into a table of function addresses that is initialized at runtime. GCC does not allow the
+        conversion of a function pointer to void* in a constant expression, which the constexpr
+        ScriptFunctionPointer constructor would need (#547, #552)
+    */
+#define TES3MP_SCRIPT_FUNCTION(name, function) {name, function}
+
+#define TES3MP_SCRIPT_FUNCTION_LIST \
+            TES3MP_SCRIPT_FUNCTION("CreateTimer",         ScriptFunctions::CreateTimer), \
+            TES3MP_SCRIPT_FUNCTION("CreateTimerEx",       ScriptFunctions::CreateTimerEx), \
+            TES3MP_SCRIPT_FUNCTION("MakePublic",          ScriptFunctions::MakePublic), \
+            TES3MP_SCRIPT_FUNCTION("CallPublic",          ScriptFunctions::CallPublic), \
+    \
+            TES3MP_SCRIPT_FUNCTION("StartTimer",          ScriptFunctions::StartTimer), \
+            TES3MP_SCRIPT_FUNCTION("StopTimer",           ScriptFunctions::StopTimer), \
+            TES3MP_SCRIPT_FUNCTION("RestartTimer",        ScriptFunctions::RestartTimer), \
+            TES3MP_SCRIPT_FUNCTION("FreeTimer",           ScriptFunctions::FreeTimer), \
+            TES3MP_SCRIPT_FUNCTION("IsTimerElapsed",      ScriptFunctions::IsTimerElapsed), \
+    \
+            ACTORAPI, \
+            BOOKAPI, \
+            CELLAPI, \
+            CHARCLASSAPI, \
+            CHATAPI, \
+            DIALOGUEAPI, \
+            FACTIONAPI, \
+            GUIAPI, \
+            ITEMAPI, \
+            MECHANICSAPI, \
+            MISCELLANEOUSAPI, \
+            POSITIONAPI, \
+            QUESTAPI, \
+            RECORDSDYNAMICAPI, \
+            SHAPESHIFTAPI, \
+            SERVERAPI, \
+            SETTINGSAPI, \
+            SPELLAPI, \
+            STATAPI, \
+            OBJECTAPI, \
+            WORLDSTATEAPI \
+
     static constexpr ScriptFunctionData functions[]{
-            {"CreateTimer",         ScriptFunctions::CreateTimer},
-            {"CreateTimerEx",       ScriptFunctions::CreateTimerEx},
-            {"MakePublic",          ScriptFunctions::MakePublic},
-            {"CallPublic",          ScriptFunctions::CallPublic},
-
-            {"StartTimer",          ScriptFunctions::StartTimer},
-            {"StopTimer",           ScriptFunctions::StopTimer},
-            {"RestartTimer",        ScriptFunctions::RestartTimer},
-            {"FreeTimer",           ScriptFunctions::FreeTimer},
-            {"IsTimerElapsed",      ScriptFunctions::IsTimerElapsed},
-
-            ACTORAPI,
-            BOOKAPI,
-            CELLAPI,
-            CHARCLASSAPI,
-            CHATAPI,
-            DIALOGUEAPI,
-            FACTIONAPI,
-            GUIAPI,
-            ITEMAPI,
-            MECHANICSAPI,
-            MISCELLANEOUSAPI,
-            POSITIONAPI,
-            QUESTAPI,
-            RECORDSDYNAMICAPI,
-            SHAPESHIFTAPI,
-            SERVERAPI,
-            SETTINGSAPI,
-            SPELLAPI,
-            STATAPI,
-            OBJECTAPI,
-            WORLDSTATEAPI
+            TES3MP_SCRIPT_FUNCTION_LIST
     };
+#undef TES3MP_SCRIPT_FUNCTION
+
+    // Addresses of the script functions above, in the same order, initialized at runtime.
+    // Index i corresponds to functions[i]
+    static void *functionAddresses[];
+    static void *GetFunctionAddress(const ScriptFunctionData &data);
+    /*
+        End of tes3mp change
+    */
 
     static constexpr ScriptCallbackData callbacks[]{
             {"OnServerInit",             Callback<>()},

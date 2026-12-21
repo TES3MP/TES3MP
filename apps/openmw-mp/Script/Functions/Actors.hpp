@@ -2,132 +2,132 @@
 #define OPENMW_ACTORAPI_HPP
 
 #define ACTORAPI \
-    {"ReadReceivedActorList",                  ActorFunctions::ReadReceivedActorList},\
-    {"ReadCellActorList",                      ActorFunctions::ReadCellActorList},\
+    TES3MP_SCRIPT_FUNCTION("ReadReceivedActorList",                  ActorFunctions::ReadReceivedActorList),\
+    TES3MP_SCRIPT_FUNCTION("ReadCellActorList",                      ActorFunctions::ReadCellActorList),\
     \
-    {"ClearActorList",                         ActorFunctions::ClearActorList},\
-    {"SetActorListPid",                        ActorFunctions::SetActorListPid},\
+    TES3MP_SCRIPT_FUNCTION("ClearActorList",                         ActorFunctions::ClearActorList),\
+    TES3MP_SCRIPT_FUNCTION("SetActorListPid",                        ActorFunctions::SetActorListPid),\
     \
-    {"CopyReceivedActorListToStore",           ActorFunctions::CopyReceivedActorListToStore},\
+    TES3MP_SCRIPT_FUNCTION("CopyReceivedActorListToStore",           ActorFunctions::CopyReceivedActorListToStore),\
     \
-    {"GetActorListSize",                       ActorFunctions::GetActorListSize},\
-    {"GetActorListAction",                     ActorFunctions::GetActorListAction},\
+    TES3MP_SCRIPT_FUNCTION("GetActorListSize",                       ActorFunctions::GetActorListSize),\
+    TES3MP_SCRIPT_FUNCTION("GetActorListAction",                     ActorFunctions::GetActorListAction),\
     \
-    {"GetActorCell",                           ActorFunctions::GetActorCell},\
-    {"GetActorRefId",                          ActorFunctions::GetActorRefId},\
-    {"GetActorRefNum",                         ActorFunctions::GetActorRefNum},\
-    {"GetActorMpNum",                          ActorFunctions::GetActorMpNum},\
+    TES3MP_SCRIPT_FUNCTION("GetActorCell",                           ActorFunctions::GetActorCell),\
+    TES3MP_SCRIPT_FUNCTION("GetActorRefId",                          ActorFunctions::GetActorRefId),\
+    TES3MP_SCRIPT_FUNCTION("GetActorRefNum",                         ActorFunctions::GetActorRefNum),\
+    TES3MP_SCRIPT_FUNCTION("GetActorMpNum",                          ActorFunctions::GetActorMpNum),\
     \
-    {"GetActorPosX",                           ActorFunctions::GetActorPosX},\
-    {"GetActorPosY",                           ActorFunctions::GetActorPosY},\
-    {"GetActorPosZ",                           ActorFunctions::GetActorPosZ},\
-    {"GetActorRotX",                           ActorFunctions::GetActorRotX},\
-    {"GetActorRotY",                           ActorFunctions::GetActorRotY},\
-    {"GetActorRotZ",                           ActorFunctions::GetActorRotZ},\
+    TES3MP_SCRIPT_FUNCTION("GetActorPosX",                           ActorFunctions::GetActorPosX),\
+    TES3MP_SCRIPT_FUNCTION("GetActorPosY",                           ActorFunctions::GetActorPosY),\
+    TES3MP_SCRIPT_FUNCTION("GetActorPosZ",                           ActorFunctions::GetActorPosZ),\
+    TES3MP_SCRIPT_FUNCTION("GetActorRotX",                           ActorFunctions::GetActorRotX),\
+    TES3MP_SCRIPT_FUNCTION("GetActorRotY",                           ActorFunctions::GetActorRotY),\
+    TES3MP_SCRIPT_FUNCTION("GetActorRotZ",                           ActorFunctions::GetActorRotZ),\
     \
-    {"GetActorHealthBase",                     ActorFunctions::GetActorHealthBase},\
-    {"GetActorHealthCurrent",                  ActorFunctions::GetActorHealthCurrent},\
-    {"GetActorHealthModified",                 ActorFunctions::GetActorHealthModified},\
-    {"GetActorMagickaBase",                    ActorFunctions::GetActorMagickaBase},\
-    {"GetActorMagickaCurrent",                 ActorFunctions::GetActorMagickaCurrent},\
-    {"GetActorMagickaModified",                ActorFunctions::GetActorMagickaModified},\
-    {"GetActorFatigueBase",                    ActorFunctions::GetActorFatigueBase},\
-    {"GetActorFatigueCurrent",                 ActorFunctions::GetActorFatigueCurrent},\
-    {"GetActorFatigueModified",                ActorFunctions::GetActorFatigueModified},\
+    TES3MP_SCRIPT_FUNCTION("GetActorHealthBase",                     ActorFunctions::GetActorHealthBase),\
+    TES3MP_SCRIPT_FUNCTION("GetActorHealthCurrent",                  ActorFunctions::GetActorHealthCurrent),\
+    TES3MP_SCRIPT_FUNCTION("GetActorHealthModified",                 ActorFunctions::GetActorHealthModified),\
+    TES3MP_SCRIPT_FUNCTION("GetActorMagickaBase",                    ActorFunctions::GetActorMagickaBase),\
+    TES3MP_SCRIPT_FUNCTION("GetActorMagickaCurrent",                 ActorFunctions::GetActorMagickaCurrent),\
+    TES3MP_SCRIPT_FUNCTION("GetActorMagickaModified",                ActorFunctions::GetActorMagickaModified),\
+    TES3MP_SCRIPT_FUNCTION("GetActorFatigueBase",                    ActorFunctions::GetActorFatigueBase),\
+    TES3MP_SCRIPT_FUNCTION("GetActorFatigueCurrent",                 ActorFunctions::GetActorFatigueCurrent),\
+    TES3MP_SCRIPT_FUNCTION("GetActorFatigueModified",                ActorFunctions::GetActorFatigueModified),\
     \
-    {"GetActorEquipmentItemRefId",             ActorFunctions::GetActorEquipmentItemRefId},\
-    {"GetActorEquipmentItemCount",             ActorFunctions::GetActorEquipmentItemCount},\
-    {"GetActorEquipmentItemCharge",            ActorFunctions::GetActorEquipmentItemCharge},\
-    {"GetActorEquipmentItemEnchantmentCharge", ActorFunctions::GetActorEquipmentItemEnchantmentCharge},\
+    TES3MP_SCRIPT_FUNCTION("GetActorEquipmentItemRefId",             ActorFunctions::GetActorEquipmentItemRefId),\
+    TES3MP_SCRIPT_FUNCTION("GetActorEquipmentItemCount",             ActorFunctions::GetActorEquipmentItemCount),\
+    TES3MP_SCRIPT_FUNCTION("GetActorEquipmentItemCharge",            ActorFunctions::GetActorEquipmentItemCharge),\
+    TES3MP_SCRIPT_FUNCTION("GetActorEquipmentItemEnchantmentCharge", ActorFunctions::GetActorEquipmentItemEnchantmentCharge),\
     \
-    {"DoesActorHavePlayerKiller",              ActorFunctions::DoesActorHavePlayerKiller},\
-    {"GetActorKillerPid",                      ActorFunctions::GetActorKillerPid},\
-    {"GetActorKillerRefId",                    ActorFunctions::GetActorKillerRefId},\
-    {"GetActorKillerRefNum",                   ActorFunctions::GetActorKillerRefNum},\
-    {"GetActorKillerMpNum",                    ActorFunctions::GetActorKillerMpNum},\
-    {"GetActorKillerName",                     ActorFunctions::GetActorKillerName},\
-    {"GetActorDeathState",                     ActorFunctions::GetActorDeathState},\
+    TES3MP_SCRIPT_FUNCTION("DoesActorHavePlayerKiller",              ActorFunctions::DoesActorHavePlayerKiller),\
+    TES3MP_SCRIPT_FUNCTION("GetActorKillerPid",                      ActorFunctions::GetActorKillerPid),\
+    TES3MP_SCRIPT_FUNCTION("GetActorKillerRefId",                    ActorFunctions::GetActorKillerRefId),\
+    TES3MP_SCRIPT_FUNCTION("GetActorKillerRefNum",                   ActorFunctions::GetActorKillerRefNum),\
+    TES3MP_SCRIPT_FUNCTION("GetActorKillerMpNum",                    ActorFunctions::GetActorKillerMpNum),\
+    TES3MP_SCRIPT_FUNCTION("GetActorKillerName",                     ActorFunctions::GetActorKillerName),\
+    TES3MP_SCRIPT_FUNCTION("GetActorDeathState",                     ActorFunctions::GetActorDeathState),\
     \
-    {"GetActorSpellsActiveChangesSize",        ActorFunctions::GetActorSpellsActiveChangesSize},\
-    {"GetActorSpellsActiveChangesAction",      ActorFunctions::GetActorSpellsActiveChangesAction},\
-    {"GetActorSpellsActiveId",                 ActorFunctions::GetActorSpellsActiveId},\
-    {"GetActorSpellsActiveDisplayName",        ActorFunctions::GetActorSpellsActiveDisplayName},\
-    {"GetActorSpellsActiveStackingState",      ActorFunctions::GetActorSpellsActiveStackingState},\
-    {"GetActorSpellsActiveEffectCount",        ActorFunctions::GetActorSpellsActiveEffectCount},\
-    {"GetActorSpellsActiveEffectId",           ActorFunctions::GetActorSpellsActiveEffectId},\
-    {"GetActorSpellsActiveEffectArg",          ActorFunctions::GetActorSpellsActiveEffectArg},\
-    {"GetActorSpellsActiveEffectMagnitude",    ActorFunctions::GetActorSpellsActiveEffectMagnitude},\
-    {"GetActorSpellsActiveEffectDuration",     ActorFunctions::GetActorSpellsActiveEffectDuration},\
-    {"GetActorSpellsActiveEffectTimeLeft",     ActorFunctions::GetActorSpellsActiveEffectTimeLeft},\
+    TES3MP_SCRIPT_FUNCTION("GetActorSpellsActiveChangesSize",        ActorFunctions::GetActorSpellsActiveChangesSize),\
+    TES3MP_SCRIPT_FUNCTION("GetActorSpellsActiveChangesAction",      ActorFunctions::GetActorSpellsActiveChangesAction),\
+    TES3MP_SCRIPT_FUNCTION("GetActorSpellsActiveId",                 ActorFunctions::GetActorSpellsActiveId),\
+    TES3MP_SCRIPT_FUNCTION("GetActorSpellsActiveDisplayName",        ActorFunctions::GetActorSpellsActiveDisplayName),\
+    TES3MP_SCRIPT_FUNCTION("GetActorSpellsActiveStackingState",      ActorFunctions::GetActorSpellsActiveStackingState),\
+    TES3MP_SCRIPT_FUNCTION("GetActorSpellsActiveEffectCount",        ActorFunctions::GetActorSpellsActiveEffectCount),\
+    TES3MP_SCRIPT_FUNCTION("GetActorSpellsActiveEffectId",           ActorFunctions::GetActorSpellsActiveEffectId),\
+    TES3MP_SCRIPT_FUNCTION("GetActorSpellsActiveEffectArg",          ActorFunctions::GetActorSpellsActiveEffectArg),\
+    TES3MP_SCRIPT_FUNCTION("GetActorSpellsActiveEffectMagnitude",    ActorFunctions::GetActorSpellsActiveEffectMagnitude),\
+    TES3MP_SCRIPT_FUNCTION("GetActorSpellsActiveEffectDuration",     ActorFunctions::GetActorSpellsActiveEffectDuration),\
+    TES3MP_SCRIPT_FUNCTION("GetActorSpellsActiveEffectTimeLeft",     ActorFunctions::GetActorSpellsActiveEffectTimeLeft),\
     \
-    {"DoesActorSpellsActiveHavePlayerCaster",  ActorFunctions::DoesActorSpellsActiveHavePlayerCaster},\
-    {"GetActorSpellsActiveCasterPid",          ActorFunctions::GetActorSpellsActiveCasterPid},\
-    {"GetActorSpellsActiveCasterRefId",        ActorFunctions::GetActorSpellsActiveCasterRefId},\
-    {"GetActorSpellsActiveCasterRefNum",       ActorFunctions::GetActorSpellsActiveCasterRefNum},\
-    {"GetActorSpellsActiveCasterMpNum",        ActorFunctions::GetActorSpellsActiveCasterMpNum},\
+    TES3MP_SCRIPT_FUNCTION("DoesActorSpellsActiveHavePlayerCaster",  ActorFunctions::DoesActorSpellsActiveHavePlayerCaster),\
+    TES3MP_SCRIPT_FUNCTION("GetActorSpellsActiveCasterPid",          ActorFunctions::GetActorSpellsActiveCasterPid),\
+    TES3MP_SCRIPT_FUNCTION("GetActorSpellsActiveCasterRefId",        ActorFunctions::GetActorSpellsActiveCasterRefId),\
+    TES3MP_SCRIPT_FUNCTION("GetActorSpellsActiveCasterRefNum",       ActorFunctions::GetActorSpellsActiveCasterRefNum),\
+    TES3MP_SCRIPT_FUNCTION("GetActorSpellsActiveCasterMpNum",        ActorFunctions::GetActorSpellsActiveCasterMpNum),\
     \
-    {"DoesActorHavePosition",                  ActorFunctions::DoesActorHavePosition},\
-    {"DoesActorHaveStatsDynamic",              ActorFunctions::DoesActorHaveStatsDynamic},\
+    TES3MP_SCRIPT_FUNCTION("DoesActorHavePosition",                  ActorFunctions::DoesActorHavePosition),\
+    TES3MP_SCRIPT_FUNCTION("DoesActorHaveStatsDynamic",              ActorFunctions::DoesActorHaveStatsDynamic),\
     \
-    {"SetActorListCell",                       ActorFunctions::SetActorListCell},\
-    {"SetActorListAction",                     ActorFunctions::SetActorListAction},\
+    TES3MP_SCRIPT_FUNCTION("SetActorListCell",                       ActorFunctions::SetActorListCell),\
+    TES3MP_SCRIPT_FUNCTION("SetActorListAction",                     ActorFunctions::SetActorListAction),\
     \
-    {"SetActorCell",                           ActorFunctions::SetActorCell},\
-    {"SetActorRefId",                          ActorFunctions::SetActorRefId},\
-    {"SetActorRefNum",                         ActorFunctions::SetActorRefNum},\
-    {"SetActorMpNum",                          ActorFunctions::SetActorMpNum},\
+    TES3MP_SCRIPT_FUNCTION("SetActorCell",                           ActorFunctions::SetActorCell),\
+    TES3MP_SCRIPT_FUNCTION("SetActorRefId",                          ActorFunctions::SetActorRefId),\
+    TES3MP_SCRIPT_FUNCTION("SetActorRefNum",                         ActorFunctions::SetActorRefNum),\
+    TES3MP_SCRIPT_FUNCTION("SetActorMpNum",                          ActorFunctions::SetActorMpNum),\
     \
-    {"SetActorPosition",                       ActorFunctions::SetActorPosition},\
-    {"SetActorRotation",                       ActorFunctions::SetActorRotation},\
+    TES3MP_SCRIPT_FUNCTION("SetActorPosition",                       ActorFunctions::SetActorPosition),\
+    TES3MP_SCRIPT_FUNCTION("SetActorRotation",                       ActorFunctions::SetActorRotation),\
     \
-    {"SetActorHealthBase",                     ActorFunctions::SetActorHealthBase},\
-    {"SetActorHealthCurrent",                  ActorFunctions::SetActorHealthCurrent},\
-    {"SetActorHealthModified",                 ActorFunctions::SetActorHealthModified},\
-    {"SetActorMagickaBase",                    ActorFunctions::SetActorMagickaBase},\
-    {"SetActorMagickaCurrent",                 ActorFunctions::SetActorMagickaCurrent},\
-    {"SetActorMagickaModified",                ActorFunctions::SetActorMagickaModified},\
-    {"SetActorFatigueBase",                    ActorFunctions::SetActorFatigueBase},\
-    {"SetActorFatigueCurrent",                 ActorFunctions::SetActorFatigueCurrent},\
-    {"SetActorFatigueModified",                ActorFunctions::SetActorFatigueModified},\
+    TES3MP_SCRIPT_FUNCTION("SetActorHealthBase",                     ActorFunctions::SetActorHealthBase),\
+    TES3MP_SCRIPT_FUNCTION("SetActorHealthCurrent",                  ActorFunctions::SetActorHealthCurrent),\
+    TES3MP_SCRIPT_FUNCTION("SetActorHealthModified",                 ActorFunctions::SetActorHealthModified),\
+    TES3MP_SCRIPT_FUNCTION("SetActorMagickaBase",                    ActorFunctions::SetActorMagickaBase),\
+    TES3MP_SCRIPT_FUNCTION("SetActorMagickaCurrent",                 ActorFunctions::SetActorMagickaCurrent),\
+    TES3MP_SCRIPT_FUNCTION("SetActorMagickaModified",                ActorFunctions::SetActorMagickaModified),\
+    TES3MP_SCRIPT_FUNCTION("SetActorFatigueBase",                    ActorFunctions::SetActorFatigueBase),\
+    TES3MP_SCRIPT_FUNCTION("SetActorFatigueCurrent",                 ActorFunctions::SetActorFatigueCurrent),\
+    TES3MP_SCRIPT_FUNCTION("SetActorFatigueModified",                ActorFunctions::SetActorFatigueModified),\
     \
-    {"SetActorDeathState",                     ActorFunctions::SetActorDeathState},\
-    {"SetActorDeathInstant",                   ActorFunctions::SetActorDeathInstant},\
-    {"SetActorSound",                          ActorFunctions::SetActorSound},\
-    {"SetActorSpellsActiveAction",             ActorFunctions::SetActorSpellsActiveAction},\
+    TES3MP_SCRIPT_FUNCTION("SetActorDeathState",                     ActorFunctions::SetActorDeathState),\
+    TES3MP_SCRIPT_FUNCTION("SetActorDeathInstant",                   ActorFunctions::SetActorDeathInstant),\
+    TES3MP_SCRIPT_FUNCTION("SetActorSound",                          ActorFunctions::SetActorSound),\
+    TES3MP_SCRIPT_FUNCTION("SetActorSpellsActiveAction",             ActorFunctions::SetActorSpellsActiveAction),\
     \
-    {"SetActorAIAction",                       ActorFunctions::SetActorAIAction},\
-    {"SetActorAITargetToPlayer",               ActorFunctions::SetActorAITargetToPlayer},\
-    {"SetActorAITargetToObject",               ActorFunctions::SetActorAITargetToObject},\
-    {"SetActorAICoordinates",                  ActorFunctions::SetActorAICoordinates},\
-    {"SetActorAIDistance",                     ActorFunctions::SetActorAIDistance},\
-    {"SetActorAIDuration",                     ActorFunctions::SetActorAIDuration},\
-    {"SetActorAIRepetition",                   ActorFunctions::SetActorAIRepetition},\
+    TES3MP_SCRIPT_FUNCTION("SetActorAIAction",                       ActorFunctions::SetActorAIAction),\
+    TES3MP_SCRIPT_FUNCTION("SetActorAITargetToPlayer",               ActorFunctions::SetActorAITargetToPlayer),\
+    TES3MP_SCRIPT_FUNCTION("SetActorAITargetToObject",               ActorFunctions::SetActorAITargetToObject),\
+    TES3MP_SCRIPT_FUNCTION("SetActorAICoordinates",                  ActorFunctions::SetActorAICoordinates),\
+    TES3MP_SCRIPT_FUNCTION("SetActorAIDistance",                     ActorFunctions::SetActorAIDistance),\
+    TES3MP_SCRIPT_FUNCTION("SetActorAIDuration",                     ActorFunctions::SetActorAIDuration),\
+    TES3MP_SCRIPT_FUNCTION("SetActorAIRepetition",                   ActorFunctions::SetActorAIRepetition),\
     \
-    {"EquipActorItem",                         ActorFunctions::EquipActorItem},\
-    {"UnequipActorItem",                       ActorFunctions::UnequipActorItem},\
+    TES3MP_SCRIPT_FUNCTION("EquipActorItem",                         ActorFunctions::EquipActorItem),\
+    TES3MP_SCRIPT_FUNCTION("UnequipActorItem",                       ActorFunctions::UnequipActorItem),\
     \
-    {"AddActorSpellActive",                    ActorFunctions::AddActorSpellActive},\
-    {"AddActorSpellActiveEffect",              ActorFunctions::AddActorSpellActiveEffect},\
+    TES3MP_SCRIPT_FUNCTION("AddActorSpellActive",                    ActorFunctions::AddActorSpellActive),\
+    TES3MP_SCRIPT_FUNCTION("AddActorSpellActiveEffect",              ActorFunctions::AddActorSpellActiveEffect),\
     \
-    {"AddActor",                               ActorFunctions::AddActor},\
+    TES3MP_SCRIPT_FUNCTION("AddActor",                               ActorFunctions::AddActor),\
     \
-    {"SendActorList",                          ActorFunctions::SendActorList},\
-    {"SendActorAuthority",                     ActorFunctions::SendActorAuthority},\
-    {"SendActorPosition",                      ActorFunctions::SendActorPosition},\
-    {"SendActorStatsDynamic",                  ActorFunctions::SendActorStatsDynamic},\
-    {"SendActorEquipment",                     ActorFunctions::SendActorEquipment},\
-    {"SendActorSpellsActiveChanges",           ActorFunctions::SendActorSpellsActiveChanges},\
-    {"SendActorSpeech",                        ActorFunctions::SendActorSpeech},\
-    {"SendActorDeath",                         ActorFunctions::SendActorDeath},\
-    {"SendActorAI",                            ActorFunctions::SendActorAI},\
-    {"SendActorCellChange",                    ActorFunctions::SendActorCellChange},\
+    TES3MP_SCRIPT_FUNCTION("SendActorList",                          ActorFunctions::SendActorList),\
+    TES3MP_SCRIPT_FUNCTION("SendActorAuthority",                     ActorFunctions::SendActorAuthority),\
+    TES3MP_SCRIPT_FUNCTION("SendActorPosition",                      ActorFunctions::SendActorPosition),\
+    TES3MP_SCRIPT_FUNCTION("SendActorStatsDynamic",                  ActorFunctions::SendActorStatsDynamic),\
+    TES3MP_SCRIPT_FUNCTION("SendActorEquipment",                     ActorFunctions::SendActorEquipment),\
+    TES3MP_SCRIPT_FUNCTION("SendActorSpellsActiveChanges",           ActorFunctions::SendActorSpellsActiveChanges),\
+    TES3MP_SCRIPT_FUNCTION("SendActorSpeech",                        ActorFunctions::SendActorSpeech),\
+    TES3MP_SCRIPT_FUNCTION("SendActorDeath",                         ActorFunctions::SendActorDeath),\
+    TES3MP_SCRIPT_FUNCTION("SendActorAI",                            ActorFunctions::SendActorAI),\
+    TES3MP_SCRIPT_FUNCTION("SendActorCellChange",                    ActorFunctions::SendActorCellChange),\
     \
-    {"ReadLastActorList",                      ActorFunctions::ReadLastActorList},\
-    {"InitializeActorList",                    ActorFunctions::InitializeActorList},\
-    {"CopyLastActorListToStore",               ActorFunctions::CopyLastActorListToStore},\
-    {"GetActorRefNumIndex",                    ActorFunctions::GetActorRefNumIndex},\
-    {"GetActorKillerRefNumIndex",              ActorFunctions::GetActorKillerRefNumIndex},\
-    {"SetActorRefNumIndex",                    ActorFunctions::SetActorRefNumIndex}
+    TES3MP_SCRIPT_FUNCTION("ReadLastActorList",                      ActorFunctions::ReadLastActorList),\
+    TES3MP_SCRIPT_FUNCTION("InitializeActorList",                    ActorFunctions::InitializeActorList),\
+    TES3MP_SCRIPT_FUNCTION("CopyLastActorListToStore",               ActorFunctions::CopyLastActorListToStore),\
+    TES3MP_SCRIPT_FUNCTION("GetActorRefNumIndex",                    ActorFunctions::GetActorRefNumIndex),\
+    TES3MP_SCRIPT_FUNCTION("GetActorKillerRefNumIndex",              ActorFunctions::GetActorKillerRefNumIndex),\
+    TES3MP_SCRIPT_FUNCTION("SetActorRefNumIndex",                    ActorFunctions::SetActorRefNumIndex)
 
 class ActorFunctions
 {

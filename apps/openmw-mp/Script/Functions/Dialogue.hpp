@@ -2,20 +2,20 @@
 #define OPENMW_DIALOGUEAPI_HPP
 
 #define DIALOGUEAPI \
-    {"ClearTopicChanges",       DialogueFunctions::ClearTopicChanges},\
+    TES3MP_SCRIPT_FUNCTION("ClearTopicChanges",       DialogueFunctions::ClearTopicChanges),\
     \
-    {"GetTopicChangesSize",     DialogueFunctions::GetTopicChangesSize},\
+    TES3MP_SCRIPT_FUNCTION("GetTopicChangesSize",     DialogueFunctions::GetTopicChangesSize),\
     \
-    {"AddTopic",                DialogueFunctions::AddTopic},\
+    TES3MP_SCRIPT_FUNCTION("AddTopic",                DialogueFunctions::AddTopic),\
     \
-    {"GetTopicId",              DialogueFunctions::GetTopicId},\
+    TES3MP_SCRIPT_FUNCTION("GetTopicId",              DialogueFunctions::GetTopicId),\
     \
-    {"SendTopicChanges",        DialogueFunctions::SendTopicChanges},\
+    TES3MP_SCRIPT_FUNCTION("SendTopicChanges",        DialogueFunctions::SendTopicChanges),\
     \
-    {"PlayAnimation",           DialogueFunctions::PlayAnimation},\
-    {"PlaySpeech",              DialogueFunctions::PlaySpeech},\
+    TES3MP_SCRIPT_FUNCTION("PlayAnimation",           DialogueFunctions::PlayAnimation),\
+    TES3MP_SCRIPT_FUNCTION("PlaySpeech",              DialogueFunctions::PlaySpeech),\
     \
-    {"InitializeTopicChanges",  DialogueFunctions::InitializeTopicChanges}
+    TES3MP_SCRIPT_FUNCTION("InitializeTopicChanges",  DialogueFunctions::InitializeTopicChanges)
 
 class DialogueFunctions
 {

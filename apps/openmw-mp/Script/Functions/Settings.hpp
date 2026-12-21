@@ -4,22 +4,22 @@
 #include "../Types.hpp"
 
 #define SETTINGSAPI \
-    {"SetDifficulty",               SettingFunctions::SetDifficulty},\
-    {"SetEnforcedLogLevel",         SettingFunctions::SetEnforcedLogLevel},\
-    {"SetPhysicsFramerate",         SettingFunctions::SetPhysicsFramerate},\
+    TES3MP_SCRIPT_FUNCTION("SetDifficulty",               SettingFunctions::SetDifficulty),\
+    TES3MP_SCRIPT_FUNCTION("SetEnforcedLogLevel",         SettingFunctions::SetEnforcedLogLevel),\
+    TES3MP_SCRIPT_FUNCTION("SetPhysicsFramerate",         SettingFunctions::SetPhysicsFramerate),\
     \
-    {"SetConsoleAllowed",           SettingFunctions::SetConsoleAllowed},\
-    {"SetBedRestAllowed",           SettingFunctions::SetBedRestAllowed},\
-    {"SetWildernessRestAllowed",    SettingFunctions::SetWildernessRestAllowed},\
-    {"SetWaitAllowed",              SettingFunctions::SetWaitAllowed},\
+    TES3MP_SCRIPT_FUNCTION("SetConsoleAllowed",           SettingFunctions::SetConsoleAllowed),\
+    TES3MP_SCRIPT_FUNCTION("SetBedRestAllowed",           SettingFunctions::SetBedRestAllowed),\
+    TES3MP_SCRIPT_FUNCTION("SetWildernessRestAllowed",    SettingFunctions::SetWildernessRestAllowed),\
+    TES3MP_SCRIPT_FUNCTION("SetWaitAllowed",              SettingFunctions::SetWaitAllowed),\
     \
-    {"SetGameSettingValue",         SettingFunctions::SetGameSettingValue},\
-    {"ClearGameSettingValues",      SettingFunctions::ClearGameSettingValues},\
+    TES3MP_SCRIPT_FUNCTION("SetGameSettingValue",         SettingFunctions::SetGameSettingValue),\
+    TES3MP_SCRIPT_FUNCTION("ClearGameSettingValues",      SettingFunctions::ClearGameSettingValues),\
     \
-    {"SetVRSettingValue",           SettingFunctions::SetVRSettingValue},\
-    {"ClearVRSettingValues",        SettingFunctions::ClearVRSettingValues},\
+    TES3MP_SCRIPT_FUNCTION("SetVRSettingValue",           SettingFunctions::SetVRSettingValue),\
+    TES3MP_SCRIPT_FUNCTION("ClearVRSettingValues",        SettingFunctions::ClearVRSettingValues),\
     \
-    {"SendSettings",                SettingFunctions::SendSettings}
+    TES3MP_SCRIPT_FUNCTION("SendSettings",                SettingFunctions::SendSettings)
 
 class SettingFunctions
 {

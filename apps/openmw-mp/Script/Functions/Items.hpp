@@ -2,46 +2,46 @@
 #define OPENMW_ITEMAPI_HPP
 
 #define ITEMAPI \
-    {"ClearInventoryChanges",                 ItemFunctions::ClearInventoryChanges},\
+    TES3MP_SCRIPT_FUNCTION("ClearInventoryChanges",                 ItemFunctions::ClearInventoryChanges),\
     \
-    {"GetEquipmentSize",                      ItemFunctions::GetEquipmentSize},\
-    {"GetEquipmentChangesSize",               ItemFunctions::GetEquipmentChangesSize},\
-    {"GetInventoryChangesSize",               ItemFunctions::GetInventoryChangesSize},\
-    {"GetInventoryChangesAction",             ItemFunctions::GetInventoryChangesAction},\
+    TES3MP_SCRIPT_FUNCTION("GetEquipmentSize",                      ItemFunctions::GetEquipmentSize),\
+    TES3MP_SCRIPT_FUNCTION("GetEquipmentChangesSize",               ItemFunctions::GetEquipmentChangesSize),\
+    TES3MP_SCRIPT_FUNCTION("GetInventoryChangesSize",               ItemFunctions::GetInventoryChangesSize),\
+    TES3MP_SCRIPT_FUNCTION("GetInventoryChangesAction",             ItemFunctions::GetInventoryChangesAction),\
     \
-    {"SetInventoryChangesAction",             ItemFunctions::SetInventoryChangesAction},\
+    TES3MP_SCRIPT_FUNCTION("SetInventoryChangesAction",             ItemFunctions::SetInventoryChangesAction),\
     \
-    {"EquipItem",                             ItemFunctions::EquipItem},\
-    {"UnequipItem",                           ItemFunctions::UnequipItem},\
+    TES3MP_SCRIPT_FUNCTION("EquipItem",                             ItemFunctions::EquipItem),\
+    TES3MP_SCRIPT_FUNCTION("UnequipItem",                           ItemFunctions::UnequipItem),\
     \
-    {"AddItemChange",                         ItemFunctions::AddItemChange},\
+    TES3MP_SCRIPT_FUNCTION("AddItemChange",                         ItemFunctions::AddItemChange),\
     \
-    {"HasItemEquipped",                       ItemFunctions::HasItemEquipped},\
+    TES3MP_SCRIPT_FUNCTION("HasItemEquipped",                       ItemFunctions::HasItemEquipped),\
     \
-    {"GetEquipmentChangesSlot",                ItemFunctions::GetEquipmentChangesSlot},\
-    {"GetEquipmentItemRefId",                 ItemFunctions::GetEquipmentItemRefId},\
-    {"GetEquipmentItemCount",                 ItemFunctions::GetEquipmentItemCount},\
-    {"GetEquipmentItemCharge",                ItemFunctions::GetEquipmentItemCharge},\
-    {"GetEquipmentItemEnchantmentCharge",     ItemFunctions::GetEquipmentItemEnchantmentCharge},\
+    TES3MP_SCRIPT_FUNCTION("GetEquipmentChangesSlot",                ItemFunctions::GetEquipmentChangesSlot),\
+    TES3MP_SCRIPT_FUNCTION("GetEquipmentItemRefId",                 ItemFunctions::GetEquipmentItemRefId),\
+    TES3MP_SCRIPT_FUNCTION("GetEquipmentItemCount",                 ItemFunctions::GetEquipmentItemCount),\
+    TES3MP_SCRIPT_FUNCTION("GetEquipmentItemCharge",                ItemFunctions::GetEquipmentItemCharge),\
+    TES3MP_SCRIPT_FUNCTION("GetEquipmentItemEnchantmentCharge",     ItemFunctions::GetEquipmentItemEnchantmentCharge),\
     \
-    {"GetInventoryItemRefId",                 ItemFunctions::GetInventoryItemRefId},\
-    {"GetInventoryItemCount",                 ItemFunctions::GetInventoryItemCount},\
-    {"GetInventoryItemCharge",                ItemFunctions::GetInventoryItemCharge},\
-    {"GetInventoryItemEnchantmentCharge",     ItemFunctions::GetInventoryItemEnchantmentCharge},\
-    {"GetInventoryItemSoul",                  ItemFunctions::GetInventoryItemSoul},\
+    TES3MP_SCRIPT_FUNCTION("GetInventoryItemRefId",                 ItemFunctions::GetInventoryItemRefId),\
+    TES3MP_SCRIPT_FUNCTION("GetInventoryItemCount",                 ItemFunctions::GetInventoryItemCount),\
+    TES3MP_SCRIPT_FUNCTION("GetInventoryItemCharge",                ItemFunctions::GetInventoryItemCharge),\
+    TES3MP_SCRIPT_FUNCTION("GetInventoryItemEnchantmentCharge",     ItemFunctions::GetInventoryItemEnchantmentCharge),\
+    TES3MP_SCRIPT_FUNCTION("GetInventoryItemSoul",                  ItemFunctions::GetInventoryItemSoul),\
     \
-    {"GetUsedItemRefId",                      ItemFunctions::GetUsedItemRefId},\
-    {"GetUsedItemCount",                      ItemFunctions::GetUsedItemCount},\
-    {"GetUsedItemCharge",                     ItemFunctions::GetUsedItemCharge},\
-    {"GetUsedItemEnchantmentCharge",          ItemFunctions::GetUsedItemEnchantmentCharge},\
-    {"GetUsedItemSoul",                       ItemFunctions::GetUsedItemSoul},\
+    TES3MP_SCRIPT_FUNCTION("GetUsedItemRefId",                      ItemFunctions::GetUsedItemRefId),\
+    TES3MP_SCRIPT_FUNCTION("GetUsedItemCount",                      ItemFunctions::GetUsedItemCount),\
+    TES3MP_SCRIPT_FUNCTION("GetUsedItemCharge",                     ItemFunctions::GetUsedItemCharge),\
+    TES3MP_SCRIPT_FUNCTION("GetUsedItemEnchantmentCharge",          ItemFunctions::GetUsedItemEnchantmentCharge),\
+    TES3MP_SCRIPT_FUNCTION("GetUsedItemSoul",                       ItemFunctions::GetUsedItemSoul),\
     \
-    {"SendEquipment",                         ItemFunctions::SendEquipment},\
-    {"SendInventoryChanges",                  ItemFunctions::SendInventoryChanges},\
-    {"SendItemUse",                           ItemFunctions::SendItemUse},\
+    TES3MP_SCRIPT_FUNCTION("SendEquipment",                         ItemFunctions::SendEquipment),\
+    TES3MP_SCRIPT_FUNCTION("SendInventoryChanges",                  ItemFunctions::SendInventoryChanges),\
+    TES3MP_SCRIPT_FUNCTION("SendItemUse",                           ItemFunctions::SendItemUse),\
     \
-    {"InitializeInventoryChanges",            ItemFunctions::InitializeInventoryChanges},\
-    {"AddItem",                               ItemFunctions::AddItem}
+    TES3MP_SCRIPT_FUNCTION("InitializeInventoryChanges",            ItemFunctions::InitializeInventoryChanges),\
+    TES3MP_SCRIPT_FUNCTION("AddItem",                               ItemFunctions::AddItem)
 
 class ItemFunctions
 {

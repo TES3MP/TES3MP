@@ -2,27 +2,27 @@
 #define OPENMW_FACTIONAPI_HPP
 
 #define FACTIONAPI \
-    {"ClearFactionChanges",      FactionFunctions::ClearFactionChanges},\
+    TES3MP_SCRIPT_FUNCTION("ClearFactionChanges",      FactionFunctions::ClearFactionChanges),\
     \
-    {"GetFactionChangesSize",    FactionFunctions::GetFactionChangesSize},\
-    {"GetFactionChangesAction",  FactionFunctions::GetFactionChangesAction},\
+    TES3MP_SCRIPT_FUNCTION("GetFactionChangesSize",    FactionFunctions::GetFactionChangesSize),\
+    TES3MP_SCRIPT_FUNCTION("GetFactionChangesAction",  FactionFunctions::GetFactionChangesAction),\
     \
-    {"GetFactionId",             FactionFunctions::GetFactionId},\
-    {"GetFactionRank",           FactionFunctions::GetFactionRank},\
-    {"GetFactionExpulsionState", FactionFunctions::GetFactionExpulsionState},\
-    {"GetFactionReputation",     FactionFunctions::GetFactionReputation},\
+    TES3MP_SCRIPT_FUNCTION("GetFactionId",             FactionFunctions::GetFactionId),\
+    TES3MP_SCRIPT_FUNCTION("GetFactionRank",           FactionFunctions::GetFactionRank),\
+    TES3MP_SCRIPT_FUNCTION("GetFactionExpulsionState", FactionFunctions::GetFactionExpulsionState),\
+    TES3MP_SCRIPT_FUNCTION("GetFactionReputation",     FactionFunctions::GetFactionReputation),\
     \
-    {"SetFactionChangesAction",  FactionFunctions::SetFactionChangesAction},\
-    {"SetFactionId",             FactionFunctions::SetFactionId},\
-    {"SetFactionRank",           FactionFunctions::SetFactionRank},\
-    {"SetFactionExpulsionState", FactionFunctions::SetFactionExpulsionState},\
-    {"SetFactionReputation",     FactionFunctions::SetFactionReputation},\
+    TES3MP_SCRIPT_FUNCTION("SetFactionChangesAction",  FactionFunctions::SetFactionChangesAction),\
+    TES3MP_SCRIPT_FUNCTION("SetFactionId",             FactionFunctions::SetFactionId),\
+    TES3MP_SCRIPT_FUNCTION("SetFactionRank",           FactionFunctions::SetFactionRank),\
+    TES3MP_SCRIPT_FUNCTION("SetFactionExpulsionState", FactionFunctions::SetFactionExpulsionState),\
+    TES3MP_SCRIPT_FUNCTION("SetFactionReputation",     FactionFunctions::SetFactionReputation),\
     \
-    {"AddFaction",               FactionFunctions::AddFaction},\
+    TES3MP_SCRIPT_FUNCTION("AddFaction",               FactionFunctions::AddFaction),\
     \
-    {"SendFactionChanges",       FactionFunctions::SendFactionChanges},\
+    TES3MP_SCRIPT_FUNCTION("SendFactionChanges",       FactionFunctions::SendFactionChanges),\
     \
-    {"InitializeFactionChanges", FactionFunctions::InitializeFactionChanges}
+    TES3MP_SCRIPT_FUNCTION("InitializeFactionChanges", FactionFunctions::InitializeFactionChanges)
 
 class FactionFunctions
 {

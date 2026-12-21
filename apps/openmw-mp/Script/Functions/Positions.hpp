@@ -4,23 +4,23 @@
 #include "../Types.hpp"
 
 #define POSITIONAPI \
-    {"GetPosX",             PositionFunctions::GetPosX},\
-    {"GetPosY",             PositionFunctions::GetPosY},\
-    {"GetPosZ",             PositionFunctions::GetPosZ},\
+    TES3MP_SCRIPT_FUNCTION("GetPosX",             PositionFunctions::GetPosX),\
+    TES3MP_SCRIPT_FUNCTION("GetPosY",             PositionFunctions::GetPosY),\
+    TES3MP_SCRIPT_FUNCTION("GetPosZ",             PositionFunctions::GetPosZ),\
     \
-    {"GetPreviousCellPosX", PositionFunctions::GetPreviousCellPosX},\
-    {"GetPreviousCellPosY", PositionFunctions::GetPreviousCellPosY},\
-    {"GetPreviousCellPosZ", PositionFunctions::GetPreviousCellPosZ},\
+    TES3MP_SCRIPT_FUNCTION("GetPreviousCellPosX", PositionFunctions::GetPreviousCellPosX),\
+    TES3MP_SCRIPT_FUNCTION("GetPreviousCellPosY", PositionFunctions::GetPreviousCellPosY),\
+    TES3MP_SCRIPT_FUNCTION("GetPreviousCellPosZ", PositionFunctions::GetPreviousCellPosZ),\
     \
-    {"GetRotX",             PositionFunctions::GetRotX},\
-    {"GetRotZ",             PositionFunctions::GetRotZ},\
+    TES3MP_SCRIPT_FUNCTION("GetRotX",             PositionFunctions::GetRotX),\
+    TES3MP_SCRIPT_FUNCTION("GetRotZ",             PositionFunctions::GetRotZ),\
     \
-    {"SetPos",              PositionFunctions::SetPos},\
-    {"SetRot",              PositionFunctions::SetRot},\
-    {"SetMomentum",         PositionFunctions::SetMomentum},\
+    TES3MP_SCRIPT_FUNCTION("SetPos",              PositionFunctions::SetPos),\
+    TES3MP_SCRIPT_FUNCTION("SetRot",              PositionFunctions::SetRot),\
+    TES3MP_SCRIPT_FUNCTION("SetMomentum",         PositionFunctions::SetMomentum),\
     \
-    {"SendPos",             PositionFunctions::SendPos},\
-    {"SendMomentum",        PositionFunctions::SendMomentum}
+    TES3MP_SCRIPT_FUNCTION("SendPos",             PositionFunctions::SendPos),\
+    TES3MP_SCRIPT_FUNCTION("SendMomentum",        PositionFunctions::SendMomentum)
 
 
 class PositionFunctions

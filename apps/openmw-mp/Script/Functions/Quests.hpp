@@ -2,27 +2,27 @@
 #define OPENMW_QUESTAPI_HPP
 
 #define QUESTAPI \
-    {"ClearJournalChanges",               QuestFunctions::ClearJournalChanges},\
+    TES3MP_SCRIPT_FUNCTION("ClearJournalChanges",               QuestFunctions::ClearJournalChanges),\
     \
-    {"GetJournalChangesSize",             QuestFunctions::GetJournalChangesSize},\
+    TES3MP_SCRIPT_FUNCTION("GetJournalChangesSize",             QuestFunctions::GetJournalChangesSize),\
     \
-    {"AddJournalEntry",                   QuestFunctions::AddJournalEntry},\
-    {"AddJournalEntryWithTimestamp",      QuestFunctions::AddJournalEntryWithTimestamp},\
-    {"AddJournalIndex",                   QuestFunctions::AddJournalIndex},\
+    TES3MP_SCRIPT_FUNCTION("AddJournalEntry",                   QuestFunctions::AddJournalEntry),\
+    TES3MP_SCRIPT_FUNCTION("AddJournalEntryWithTimestamp",      QuestFunctions::AddJournalEntryWithTimestamp),\
+    TES3MP_SCRIPT_FUNCTION("AddJournalIndex",                   QuestFunctions::AddJournalIndex),\
     \
-    {"SetReputation",                     QuestFunctions::SetReputation},\
+    TES3MP_SCRIPT_FUNCTION("SetReputation",                     QuestFunctions::SetReputation),\
     \
-    {"GetJournalItemQuest",               QuestFunctions::GetJournalItemQuest},\
-    {"GetJournalItemIndex",               QuestFunctions::GetJournalItemIndex},\
-    {"GetJournalItemType",                QuestFunctions::GetJournalItemType},\
-    {"GetJournalItemActorRefId",          QuestFunctions::GetJournalItemActorRefId},\
+    TES3MP_SCRIPT_FUNCTION("GetJournalItemQuest",               QuestFunctions::GetJournalItemQuest),\
+    TES3MP_SCRIPT_FUNCTION("GetJournalItemIndex",               QuestFunctions::GetJournalItemIndex),\
+    TES3MP_SCRIPT_FUNCTION("GetJournalItemType",                QuestFunctions::GetJournalItemType),\
+    TES3MP_SCRIPT_FUNCTION("GetJournalItemActorRefId",          QuestFunctions::GetJournalItemActorRefId),\
     \
-    {"GetReputation",                     QuestFunctions::GetReputation},\
+    TES3MP_SCRIPT_FUNCTION("GetReputation",                     QuestFunctions::GetReputation),\
     \
-    {"SendJournalChanges",                QuestFunctions::SendJournalChanges},\
-    {"SendReputation",                    QuestFunctions::SendReputation},\
+    TES3MP_SCRIPT_FUNCTION("SendJournalChanges",                QuestFunctions::SendJournalChanges),\
+    TES3MP_SCRIPT_FUNCTION("SendReputation",                    QuestFunctions::SendReputation),\
     \
-    {"InitializeJournalChanges",          QuestFunctions::InitializeJournalChanges}
+    TES3MP_SCRIPT_FUNCTION("InitializeJournalChanges",          QuestFunctions::InitializeJournalChanges)
 
 class QuestFunctions
 {

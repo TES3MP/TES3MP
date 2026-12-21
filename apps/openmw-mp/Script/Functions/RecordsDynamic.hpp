@@ -4,139 +4,139 @@
 #include "../Types.hpp"
 
 #define RECORDSDYNAMICAPI \
-    {"ClearRecords",                            RecordsDynamicFunctions::ClearRecords},\
+    TES3MP_SCRIPT_FUNCTION("ClearRecords",                            RecordsDynamicFunctions::ClearRecords),\
     \
-    {"GetRecordType",                           RecordsDynamicFunctions::GetRecordType},\
-    {"GetRecordCount",                          RecordsDynamicFunctions::GetRecordCount},\
-    {"GetRecordEffectCount",                    RecordsDynamicFunctions::GetRecordEffectCount},\
+    TES3MP_SCRIPT_FUNCTION("GetRecordType",                           RecordsDynamicFunctions::GetRecordType),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordCount",                          RecordsDynamicFunctions::GetRecordCount),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordEffectCount",                    RecordsDynamicFunctions::GetRecordEffectCount),\
     \
-    {"GetRecordId",                             RecordsDynamicFunctions::GetRecordId},\
-    {"GetRecordBaseId",                         RecordsDynamicFunctions::GetRecordBaseId},\
+    TES3MP_SCRIPT_FUNCTION("GetRecordId",                             RecordsDynamicFunctions::GetRecordId),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordBaseId",                         RecordsDynamicFunctions::GetRecordBaseId),\
     \
-    {"GetRecordSubtype",                        RecordsDynamicFunctions::GetRecordSubtype},\
-    {"GetRecordName",                           RecordsDynamicFunctions::GetRecordName},\
-    {"GetRecordModel",                          RecordsDynamicFunctions::GetRecordModel},\
-    {"GetRecordIcon",                           RecordsDynamicFunctions::GetRecordIcon},\
-    {"GetRecordScript",                         RecordsDynamicFunctions::GetRecordScript},\
-    {"GetRecordEnchantmentId",                  RecordsDynamicFunctions::GetRecordEnchantmentId},\
-    {"GetRecordEnchantmentCharge",              RecordsDynamicFunctions::GetRecordEnchantmentCharge},\
+    TES3MP_SCRIPT_FUNCTION("GetRecordSubtype",                        RecordsDynamicFunctions::GetRecordSubtype),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordName",                           RecordsDynamicFunctions::GetRecordName),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordModel",                          RecordsDynamicFunctions::GetRecordModel),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordIcon",                           RecordsDynamicFunctions::GetRecordIcon),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordScript",                         RecordsDynamicFunctions::GetRecordScript),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordEnchantmentId",                  RecordsDynamicFunctions::GetRecordEnchantmentId),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordEnchantmentCharge",              RecordsDynamicFunctions::GetRecordEnchantmentCharge),\
     \
-    {"GetRecordAutoCalc",                       RecordsDynamicFunctions::GetRecordAutoCalc},\
-    {"GetRecordCharge",                         RecordsDynamicFunctions::GetRecordCharge},\
-    {"GetRecordCost",                           RecordsDynamicFunctions::GetRecordCost},\
-    {"GetRecordFlags",                          RecordsDynamicFunctions::GetRecordFlags},\
-    {"GetRecordValue",                          RecordsDynamicFunctions::GetRecordValue},\
-    {"GetRecordWeight",                         RecordsDynamicFunctions::GetRecordWeight},\
-    {"GetRecordQuantity",                       RecordsDynamicFunctions::GetRecordQuantity},\
+    TES3MP_SCRIPT_FUNCTION("GetRecordAutoCalc",                       RecordsDynamicFunctions::GetRecordAutoCalc),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordCharge",                         RecordsDynamicFunctions::GetRecordCharge),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordCost",                           RecordsDynamicFunctions::GetRecordCost),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordFlags",                          RecordsDynamicFunctions::GetRecordFlags),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordValue",                          RecordsDynamicFunctions::GetRecordValue),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordWeight",                         RecordsDynamicFunctions::GetRecordWeight),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordQuantity",                       RecordsDynamicFunctions::GetRecordQuantity),\
     \
-    {"GetRecordEffectId",                       RecordsDynamicFunctions::GetRecordEffectId},\
-    {"GetRecordEffectAttribute",                RecordsDynamicFunctions::GetRecordEffectAttribute},\
-    {"GetRecordEffectSkill",                    RecordsDynamicFunctions::GetRecordEffectSkill},\
-    {"GetRecordEffectRangeType",                RecordsDynamicFunctions::GetRecordEffectRangeType},\
-    {"GetRecordEffectArea",                     RecordsDynamicFunctions::GetRecordEffectArea},\
-    {"GetRecordEffectDuration",                 RecordsDynamicFunctions::GetRecordEffectDuration},\
-    {"GetRecordEffectMagnitudeMax",             RecordsDynamicFunctions::GetRecordEffectMagnitudeMax},\
-    {"GetRecordEffectMagnitudeMin",             RecordsDynamicFunctions::GetRecordEffectMagnitudeMin},\
+    TES3MP_SCRIPT_FUNCTION("GetRecordEffectId",                       RecordsDynamicFunctions::GetRecordEffectId),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordEffectAttribute",                RecordsDynamicFunctions::GetRecordEffectAttribute),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordEffectSkill",                    RecordsDynamicFunctions::GetRecordEffectSkill),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordEffectRangeType",                RecordsDynamicFunctions::GetRecordEffectRangeType),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordEffectArea",                     RecordsDynamicFunctions::GetRecordEffectArea),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordEffectDuration",                 RecordsDynamicFunctions::GetRecordEffectDuration),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordEffectMagnitudeMax",             RecordsDynamicFunctions::GetRecordEffectMagnitudeMax),\
+    TES3MP_SCRIPT_FUNCTION("GetRecordEffectMagnitudeMin",             RecordsDynamicFunctions::GetRecordEffectMagnitudeMin),\
     \
-    {"SetRecordType",                           RecordsDynamicFunctions::SetRecordType},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordType",                           RecordsDynamicFunctions::SetRecordType),\
     \
-    {"SetRecordId",                             RecordsDynamicFunctions::SetRecordId},\
-    {"SetRecordBaseId",                         RecordsDynamicFunctions::SetRecordBaseId},\
-    {"SetRecordInventoryBaseId",                RecordsDynamicFunctions::SetRecordInventoryBaseId},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordId",                             RecordsDynamicFunctions::SetRecordId),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordBaseId",                         RecordsDynamicFunctions::SetRecordBaseId),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordInventoryBaseId",                RecordsDynamicFunctions::SetRecordInventoryBaseId),\
     \
-    {"SetRecordSubtype",                        RecordsDynamicFunctions::SetRecordSubtype},\
-    {"SetRecordName",                           RecordsDynamicFunctions::SetRecordName},\
-    {"SetRecordModel",                          RecordsDynamicFunctions::SetRecordModel},\
-    {"SetRecordIcon",                           RecordsDynamicFunctions::SetRecordIcon},\
-    {"SetRecordScript",                         RecordsDynamicFunctions::SetRecordScript},\
-    {"SetRecordEnchantmentId",                  RecordsDynamicFunctions::SetRecordEnchantmentId},\
-    {"SetRecordEnchantmentCharge",              RecordsDynamicFunctions::SetRecordEnchantmentCharge},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordSubtype",                        RecordsDynamicFunctions::SetRecordSubtype),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordName",                           RecordsDynamicFunctions::SetRecordName),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordModel",                          RecordsDynamicFunctions::SetRecordModel),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordIcon",                           RecordsDynamicFunctions::SetRecordIcon),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordScript",                         RecordsDynamicFunctions::SetRecordScript),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordEnchantmentId",                  RecordsDynamicFunctions::SetRecordEnchantmentId),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordEnchantmentCharge",              RecordsDynamicFunctions::SetRecordEnchantmentCharge),\
     \
-    {"SetRecordAutoCalc",                       RecordsDynamicFunctions::SetRecordAutoCalc},\
-    {"SetRecordCharge",                         RecordsDynamicFunctions::SetRecordCharge},\
-    {"SetRecordCost",                           RecordsDynamicFunctions::SetRecordCost},\
-    {"SetRecordFlags",                          RecordsDynamicFunctions::SetRecordFlags},\
-    {"SetRecordValue",                          RecordsDynamicFunctions::SetRecordValue},\
-    {"SetRecordWeight",                         RecordsDynamicFunctions::SetRecordWeight},\
-    {"SetRecordQuality",                        RecordsDynamicFunctions::SetRecordQuality},\
-    {"SetRecordUses",                           RecordsDynamicFunctions::SetRecordUses},\
-    {"SetRecordTime",                           RecordsDynamicFunctions::SetRecordTime},\
-    {"SetRecordRadius",                         RecordsDynamicFunctions::SetRecordRadius},\
-    {"SetRecordColor",                          RecordsDynamicFunctions::SetRecordColor},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordAutoCalc",                       RecordsDynamicFunctions::SetRecordAutoCalc),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordCharge",                         RecordsDynamicFunctions::SetRecordCharge),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordCost",                           RecordsDynamicFunctions::SetRecordCost),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordFlags",                          RecordsDynamicFunctions::SetRecordFlags),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordValue",                          RecordsDynamicFunctions::SetRecordValue),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordWeight",                         RecordsDynamicFunctions::SetRecordWeight),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordQuality",                        RecordsDynamicFunctions::SetRecordQuality),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordUses",                           RecordsDynamicFunctions::SetRecordUses),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordTime",                           RecordsDynamicFunctions::SetRecordTime),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordRadius",                         RecordsDynamicFunctions::SetRecordRadius),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordColor",                          RecordsDynamicFunctions::SetRecordColor),\
     \
-    {"SetRecordArmorRating",                    RecordsDynamicFunctions::SetRecordArmorRating},\
-    {"SetRecordHealth",                         RecordsDynamicFunctions::SetRecordHealth},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordArmorRating",                    RecordsDynamicFunctions::SetRecordArmorRating),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordHealth",                         RecordsDynamicFunctions::SetRecordHealth),\
     \
-    {"SetRecordDamageChop",                     RecordsDynamicFunctions::SetRecordDamageChop},\
-    {"SetRecordDamageSlash",                    RecordsDynamicFunctions::SetRecordDamageSlash},\
-    {"SetRecordDamageThrust",                   RecordsDynamicFunctions::SetRecordDamageThrust},\
-    {"SetRecordReach",                          RecordsDynamicFunctions::SetRecordReach},\
-    {"SetRecordSpeed",                          RecordsDynamicFunctions::SetRecordSpeed},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordDamageChop",                     RecordsDynamicFunctions::SetRecordDamageChop),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordDamageSlash",                    RecordsDynamicFunctions::SetRecordDamageSlash),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordDamageThrust",                   RecordsDynamicFunctions::SetRecordDamageThrust),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordReach",                          RecordsDynamicFunctions::SetRecordReach),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordSpeed",                          RecordsDynamicFunctions::SetRecordSpeed),\
     \
-    {"SetRecordKeyState",                       RecordsDynamicFunctions::SetRecordKeyState},\
-    {"SetRecordScrollState",                    RecordsDynamicFunctions::SetRecordScrollState},\
-    {"SetRecordSkillId",                        RecordsDynamicFunctions::SetRecordSkillId},\
-    {"SetRecordText",                           RecordsDynamicFunctions::SetRecordText},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordKeyState",                       RecordsDynamicFunctions::SetRecordKeyState),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordScrollState",                    RecordsDynamicFunctions::SetRecordScrollState),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordSkillId",                        RecordsDynamicFunctions::SetRecordSkillId),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordText",                           RecordsDynamicFunctions::SetRecordText),\
     \
-    {"SetRecordHair",                           RecordsDynamicFunctions::SetRecordHair},\
-    {"SetRecordHead",                           RecordsDynamicFunctions::SetRecordHead},\
-    {"SetRecordGender",                         RecordsDynamicFunctions::SetRecordGender},\
-    {"SetRecordRace",                           RecordsDynamicFunctions::SetRecordRace},\
-    {"SetRecordClass",                          RecordsDynamicFunctions::SetRecordClass},\
-    {"SetRecordFaction",                        RecordsDynamicFunctions::SetRecordFaction},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordHair",                           RecordsDynamicFunctions::SetRecordHair),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordHead",                           RecordsDynamicFunctions::SetRecordHead),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordGender",                         RecordsDynamicFunctions::SetRecordGender),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordRace",                           RecordsDynamicFunctions::SetRecordRace),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordClass",                          RecordsDynamicFunctions::SetRecordClass),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordFaction",                        RecordsDynamicFunctions::SetRecordFaction),\
     \
-    {"SetRecordScale",                          RecordsDynamicFunctions::SetRecordScale},\
-    {"SetRecordBloodType",                      RecordsDynamicFunctions::SetRecordBloodType},\
-    {"SetRecordVampireState",                   RecordsDynamicFunctions::SetRecordVampireState},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordScale",                          RecordsDynamicFunctions::SetRecordScale),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordBloodType",                      RecordsDynamicFunctions::SetRecordBloodType),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordVampireState",                   RecordsDynamicFunctions::SetRecordVampireState),\
     \
-    {"SetRecordLevel",                          RecordsDynamicFunctions::SetRecordLevel},\
-    {"SetRecordMagicka",                        RecordsDynamicFunctions::SetRecordMagicka},\
-    {"SetRecordFatigue",                        RecordsDynamicFunctions::SetRecordFatigue},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordLevel",                          RecordsDynamicFunctions::SetRecordLevel),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordMagicka",                        RecordsDynamicFunctions::SetRecordMagicka),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordFatigue",                        RecordsDynamicFunctions::SetRecordFatigue),\
     \
-    {"SetRecordSoulValue",                      RecordsDynamicFunctions::SetRecordSoulValue},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordSoulValue",                      RecordsDynamicFunctions::SetRecordSoulValue),\
     \
-    {"SetRecordAIFight",                        RecordsDynamicFunctions::SetRecordAIFight},\
-    {"SetRecordAIFlee",                         RecordsDynamicFunctions::SetRecordAIFlee},\
-    {"SetRecordAIAlarm",                        RecordsDynamicFunctions::SetRecordAIAlarm},\
-    {"SetRecordAIServices",                     RecordsDynamicFunctions::SetRecordAIServices},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordAIFight",                        RecordsDynamicFunctions::SetRecordAIFight),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordAIFlee",                         RecordsDynamicFunctions::SetRecordAIFlee),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordAIAlarm",                        RecordsDynamicFunctions::SetRecordAIAlarm),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordAIServices",                     RecordsDynamicFunctions::SetRecordAIServices),\
     \
-    {"SetRecordSound",                          RecordsDynamicFunctions::SetRecordSound},\
-    {"SetRecordVolume",                         RecordsDynamicFunctions::SetRecordVolume},\
-    {"SetRecordMinRange",                       RecordsDynamicFunctions::SetRecordMinRange},\
-    {"SetRecordMaxRange",                       RecordsDynamicFunctions::SetRecordMaxRange},\
-    {"SetRecordOpenSound",                      RecordsDynamicFunctions::SetRecordOpenSound},\
-    {"SetRecordCloseSound",                     RecordsDynamicFunctions::SetRecordCloseSound},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordSound",                          RecordsDynamicFunctions::SetRecordSound),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordVolume",                         RecordsDynamicFunctions::SetRecordVolume),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordMinRange",                       RecordsDynamicFunctions::SetRecordMinRange),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordMaxRange",                       RecordsDynamicFunctions::SetRecordMaxRange),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordOpenSound",                      RecordsDynamicFunctions::SetRecordOpenSound),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordCloseSound",                     RecordsDynamicFunctions::SetRecordCloseSound),\
     \
-    {"SetRecordScriptText",                     RecordsDynamicFunctions::SetRecordScriptText},\
-    {"SetRecordIntegerVariable",                RecordsDynamicFunctions::SetRecordIntegerVariable},\
-    {"SetRecordFloatVariable",                  RecordsDynamicFunctions::SetRecordFloatVariable},\
-    {"SetRecordStringVariable",                 RecordsDynamicFunctions::SetRecordStringVariable},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordScriptText",                     RecordsDynamicFunctions::SetRecordScriptText),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordIntegerVariable",                RecordsDynamicFunctions::SetRecordIntegerVariable),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordFloatVariable",                  RecordsDynamicFunctions::SetRecordFloatVariable),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordStringVariable",                 RecordsDynamicFunctions::SetRecordStringVariable),\
     \
-    {"SetRecordIdByIndex",                      RecordsDynamicFunctions::SetRecordIdByIndex},\
-    {"SetRecordEnchantmentIdByIndex",           RecordsDynamicFunctions::SetRecordEnchantmentIdByIndex},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordIdByIndex",                      RecordsDynamicFunctions::SetRecordIdByIndex),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordEnchantmentIdByIndex",           RecordsDynamicFunctions::SetRecordEnchantmentIdByIndex),\
     \
-    {"SetRecordEffectId",                       RecordsDynamicFunctions::SetRecordEffectId},\
-    {"SetRecordEffectAttribute",                RecordsDynamicFunctions::SetRecordEffectAttribute},\
-    {"SetRecordEffectSkill",                    RecordsDynamicFunctions::SetRecordEffectSkill},\
-    {"SetRecordEffectRangeType",                RecordsDynamicFunctions::SetRecordEffectRangeType},\
-    {"SetRecordEffectArea",                     RecordsDynamicFunctions::SetRecordEffectArea},\
-    {"SetRecordEffectDuration",                 RecordsDynamicFunctions::SetRecordEffectDuration},\
-    {"SetRecordEffectMagnitudeMax",             RecordsDynamicFunctions::SetRecordEffectMagnitudeMax},\
-    {"SetRecordEffectMagnitudeMin",             RecordsDynamicFunctions::SetRecordEffectMagnitudeMin},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordEffectId",                       RecordsDynamicFunctions::SetRecordEffectId),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordEffectAttribute",                RecordsDynamicFunctions::SetRecordEffectAttribute),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordEffectSkill",                    RecordsDynamicFunctions::SetRecordEffectSkill),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordEffectRangeType",                RecordsDynamicFunctions::SetRecordEffectRangeType),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordEffectArea",                     RecordsDynamicFunctions::SetRecordEffectArea),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordEffectDuration",                 RecordsDynamicFunctions::SetRecordEffectDuration),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordEffectMagnitudeMax",             RecordsDynamicFunctions::SetRecordEffectMagnitudeMax),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordEffectMagnitudeMin",             RecordsDynamicFunctions::SetRecordEffectMagnitudeMin),\
     \
-    {"SetRecordBodyPartType",                   RecordsDynamicFunctions::SetRecordBodyPartType},\
-    {"SetRecordBodyPartIdForMale",              RecordsDynamicFunctions::SetRecordBodyPartIdForMale},\
-    {"SetRecordBodyPartIdForFemale",            RecordsDynamicFunctions::SetRecordBodyPartIdForFemale},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordBodyPartType",                   RecordsDynamicFunctions::SetRecordBodyPartType),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordBodyPartIdForMale",              RecordsDynamicFunctions::SetRecordBodyPartIdForMale),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordBodyPartIdForFemale",            RecordsDynamicFunctions::SetRecordBodyPartIdForFemale),\
     \
-    {"SetRecordInventoryItemId",                RecordsDynamicFunctions::SetRecordInventoryItemId},\
-    {"SetRecordInventoryItemCount",             RecordsDynamicFunctions::SetRecordInventoryItemCount},\
+    TES3MP_SCRIPT_FUNCTION("SetRecordInventoryItemId",                RecordsDynamicFunctions::SetRecordInventoryItemId),\
+    TES3MP_SCRIPT_FUNCTION("SetRecordInventoryItemCount",             RecordsDynamicFunctions::SetRecordInventoryItemCount),\
     \
-    {"AddRecord",                               RecordsDynamicFunctions::AddRecord},\
-    {"AddRecordEffect",                         RecordsDynamicFunctions::AddRecordEffect},\
-    {"AddRecordBodyPart",                       RecordsDynamicFunctions::AddRecordBodyPart},\
-    {"AddRecordInventoryItem",                  RecordsDynamicFunctions::AddRecordInventoryItem},\
+    TES3MP_SCRIPT_FUNCTION("AddRecord",                               RecordsDynamicFunctions::AddRecord),\
+    TES3MP_SCRIPT_FUNCTION("AddRecordEffect",                         RecordsDynamicFunctions::AddRecordEffect),\
+    TES3MP_SCRIPT_FUNCTION("AddRecordBodyPart",                       RecordsDynamicFunctions::AddRecordBodyPart),\
+    TES3MP_SCRIPT_FUNCTION("AddRecordInventoryItem",                  RecordsDynamicFunctions::AddRecordInventoryItem),\
     \
-    {"SendRecordDynamic",                       RecordsDynamicFunctions::SendRecordDynamic}
+    TES3MP_SCRIPT_FUNCTION("SendRecordDynamic",                       RecordsDynamicFunctions::SendRecordDynamic)
 
 class RecordsDynamicFunctions
 {

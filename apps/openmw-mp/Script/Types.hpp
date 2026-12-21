@@ -98,14 +98,18 @@ struct CallbackIdentity
 
 struct ScriptFunctionPointer : public ScriptIdentity
 {
-    void *addr;
-#if (!defined(__clang__) && defined(__GNUC__))
+    /*
+        Start of tes3mp change
+
+        Only the signature is stored here. Converting a function pointer to void* is not allowed in a
+        constant expression with GCC, so the address is kept separately in
+        ScriptFunctions::functionAddresses, which is initialized at runtime (#547, #552)
+    */
     template<typename R, typename... Types>
-    constexpr ScriptFunctionPointer(Function<R, Types...> addr) : ScriptIdentity(addr), addr((void*)(addr)) {}
-#else
-    template<typename R, typename... Types>
-    constexpr ScriptFunctionPointer(Function<R, Types...> addr) : ScriptIdentity(addr), addr(addr) {}
-#endif
+    constexpr ScriptFunctionPointer(Function<R, Types...> addr) : ScriptIdentity(addr) {}
+    /*
+        End of tes3mp change
+    */
 };
 
 struct ScriptFunctionData
