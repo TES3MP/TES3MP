@@ -29,6 +29,8 @@ extern "C"
 typedef SSIZE_T ssize_t;
 #endif
 
+#include "libavutildefines.hpp"
+
 namespace Video
 {
 
@@ -43,7 +45,11 @@ protected:
     AVCodecContext* mAudioContext;
     AVStream *mAVStream;
     enum AVSampleFormat mOutputSampleFormat;
+    #if TES3MP_FFMPEG_5_OR_GREATER
+    AVChannelLayout mOutputChannelLayout;
+    #else
     uint64_t mOutputChannelLayout;
+    #endif
     int mOutputSampleRate;
     ssize_t mFramePos;
     ssize_t mFrameSize;

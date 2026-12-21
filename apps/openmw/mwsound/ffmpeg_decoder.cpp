@@ -26,7 +26,11 @@ int FFmpeg_Decoder::readPacket(void *user_data, uint8_t *buf, int buf_size)
     }
 }
 
+#if TES3MP_FFMPEG_CONST_WRITEPACKET
+int FFmpeg_Decoder::writePacket(void *, const uint8_t *, int)
+#else
 int FFmpeg_Decoder::writePacket(void *, uint8_t *, int)
+#endif
 {
     Log(Debug::Error) << "can't write to read-only stream";
     return -1;
@@ -121,7 +125,7 @@ bool FFmpeg_Decoder::getAVAudioData()
             if(!mDataBuf || mDataBufLen < mFrame->nb_samples)
             {
                 av_freep(&mDataBuf);
-                if(av_samples_alloc(&mDataBuf, nullptr, av_get_channel_layout_nb_channels(mOutputChannelLayout),
+                if(av_samples_alloc(&mDataBuf, nullptr, TES3MP_NB_CHANNELS(mOutputChannelLayout),
                                     mFrame->nb_samples, mOutputSampleFormat, 0) < 0)
                     return false;
                 else
@@ -156,7 +160,7 @@ size_t FFmpeg_Decoder::readAVAudioData(void *data, size_t length)
             if(!getAVAudioData())
                 break;
             mFramePos = 0;
-            mFrameSize = mFrame->nb_samples * av_get_channel_layout_nb_channels(mOutputChannelLayout) *
+            mFrameSize = mFrame->nb_samples * TES3MP_NB_CHANNELS(mOutputChannelLayout) *
                          av_get_bytes_per_sample(mOutputSampleFormat);
         }
 
@@ -253,11 +257,19 @@ void FFmpeg_Decoder::open(const std::string &fname)
         else
             mOutputSampleFormat = AV_SAMPLE_FMT_S16;
 
+#if TES3MP_FFMPEG_5_OR_GREATER
+        mOutputChannelLayout = (*mStream)->codecpar->ch_layout;
+        if(mOutputChannelLayout.u.mask == 0)
+            av_channel_layout_default(&mOutputChannelLayout, mCodecCtx->ch_layout.nb_channels);
+
+        mCodecCtx->ch_layout = mOutputChannelLayout;
+#else
         mOutputChannelLayout = (*mStream)->codecpar->channel_layout;
         if(mOutputChannelLayout == 0)
             mOutputChannelLayout = av_get_default_channel_layout(mCodecCtx->channels);
 
         mCodecCtx->channel_layout = mOutputChannelLayout;
+#endif
     }
     catch(...)
     {
@@ -343,42 +355,96 @@ void FFmpeg_Decoder::getInfo(int *samplerate, ChannelConfig *chans, SampleType *
         *type = SampleType_Int16;
     }
 
+#if TES3MP_FFMPEG_5_OR_GREATER
+    if(mOutputChannelLayout.u.mask == AV_CH_LAYOUT_MONO)
+#else
     if(mOutputChannelLayout == AV_CH_LAYOUT_MONO)
+#endif
         *chans = ChannelConfig_Mono;
+#if TES3MP_FFMPEG_5_OR_GREATER
+    else if(mOutputChannelLayout.u.mask == AV_CH_LAYOUT_STEREO)
+#else
     else if(mOutputChannelLayout == AV_CH_LAYOUT_STEREO)
+#endif
         *chans = ChannelConfig_Stereo;
+#if TES3MP_FFMPEG_5_OR_GREATER
+    else if(mOutputChannelLayout.u.mask == AV_CH_LAYOUT_QUAD)
+#else
     else if(mOutputChannelLayout == AV_CH_LAYOUT_QUAD)
+#endif
         *chans = ChannelConfig_Quad;
+#if TES3MP_FFMPEG_5_OR_GREATER
+    else if(mOutputChannelLayout.u.mask == AV_CH_LAYOUT_5POINT1)
+#else
     else if(mOutputChannelLayout == AV_CH_LAYOUT_5POINT1)
+#endif
         *chans = ChannelConfig_5point1;
+#if TES3MP_FFMPEG_5_OR_GREATER
+    else if(mOutputChannelLayout.u.mask == AV_CH_LAYOUT_7POINT1)
+#else
     else if(mOutputChannelLayout == AV_CH_LAYOUT_7POINT1)
+#endif
         *chans = ChannelConfig_7point1;
     else
     {
         char str[1024];
+#if TES3MP_FFMPEG_5_OR_GREATER
+        av_channel_layout_describe(&mCodecCtx->ch_layout, str, sizeof(str));
+#else
         av_get_channel_layout_string(str, sizeof(str), mCodecCtx->channels, mCodecCtx->channel_layout);
+#endif
         Log(Debug::Error) << "Unsupported channel layout: "<< str;
 
+#if TES3MP_FFMPEG_5_OR_GREATER
+        if(mCodecCtx->ch_layout.nb_channels == 1)
+        {
+            mOutputChannelLayout = AV_CHANNEL_LAYOUT_MONO;
+#else
         if(mCodecCtx->channels == 1)
         {
             mOutputChannelLayout = AV_CH_LAYOUT_MONO;
+#endif
             *chans = ChannelConfig_Mono;
         }
         else
         {
+#if TES3MP_FFMPEG_5_OR_GREATER
+            mOutputChannelLayout = AV_CHANNEL_LAYOUT_STEREO;
+#else
             mOutputChannelLayout = AV_CH_LAYOUT_STEREO;
+#endif
             *chans = ChannelConfig_Stereo;
         }
     }
 
     *samplerate = mCodecCtx->sample_rate;
+#if TES3MP_FFMPEG_5_OR_GREATER
+    AVChannelLayout ch_layout = mCodecCtx->ch_layout;
+    if(ch_layout.u.mask == 0)
+        av_channel_layout_default(&ch_layout, mCodecCtx->ch_layout.nb_channels);
+
+    if(mOutputSampleFormat != mCodecCtx->sample_fmt ||
+       mOutputChannelLayout.u.mask != ch_layout.u.mask)
+#else
     int64_t ch_layout = mCodecCtx->channel_layout;
     if(ch_layout == 0)
         ch_layout = av_get_default_channel_layout(mCodecCtx->channels);
 
     if(mOutputSampleFormat != mCodecCtx->sample_fmt ||
        mOutputChannelLayout != ch_layout)
+#endif
     {
+#if TES3MP_FFMPEG_5_OR_GREATER
+        swr_alloc_set_opts2(&mSwr,                         // SwrContext
+                          &mOutputChannelLayout,          // output ch layout
+                          mOutputSampleFormat,            // output sample format
+                          mCodecCtx->sample_rate, // output sample rate
+                          &ch_layout,                     // input ch layout
+                          mCodecCtx->sample_fmt,         // input sample format
+                          mCodecCtx->sample_rate, // input sample rate
+                          0,                              // logging level offset
+                          nullptr);                          // log context
+#else
         mSwr = swr_alloc_set_opts(mSwr,                   // SwrContext
                           mOutputChannelLayout,           // output ch layout
                           mOutputSampleFormat,            // output sample format
@@ -388,6 +454,7 @@ void FFmpeg_Decoder::getInfo(int *samplerate, ChannelConfig *chans, SampleType *
                           mCodecCtx->sample_rate, // input sample rate
                           0,                              // logging level offset
                           nullptr);                          // log context
+#endif
         if(!mSwr)
             throw std::runtime_error("Couldn't allocate SwrContext");
         int init=swr_init(mSwr);
@@ -416,7 +483,7 @@ void FFmpeg_Decoder::readAll(std::vector<char> &output)
 
     while(getAVAudioData())
     {
-        size_t got = mFrame->nb_samples * av_get_channel_layout_nb_channels(mOutputChannelLayout) *
+        size_t got = mFrame->nb_samples * TES3MP_NB_CHANNELS(mOutputChannelLayout) *
                      av_get_bytes_per_sample(mOutputSampleFormat);
         const char *inbuf = reinterpret_cast<char*>(mFrameData[0]);
         output.insert(output.end(), inbuf, inbuf+got);
@@ -425,7 +492,7 @@ void FFmpeg_Decoder::readAll(std::vector<char> &output)
 
 size_t FFmpeg_Decoder::getSampleOffset()
 {
-    int delay = (mFrameSize-mFramePos) / av_get_channel_layout_nb_channels(mOutputChannelLayout) /
+    int delay = (mFrameSize-mFramePos) / TES3MP_NB_CHANNELS(mOutputChannelLayout) /
                 av_get_bytes_per_sample(mOutputSampleFormat);
     return (int)(mNextPts*mCodecCtx->sample_rate) - delay;
 }
@@ -441,7 +508,11 @@ FFmpeg_Decoder::FFmpeg_Decoder(const VFS::Manager* vfs)
   , mNextPts(0.0)
   , mSwr(nullptr)
   , mOutputSampleFormat(AV_SAMPLE_FMT_NONE)
+  #if TES3MP_FFMPEG_5_OR_GREATER
+  , mOutputChannelLayout({})
+#else
   , mOutputChannelLayout(0)
+#endif
   , mDataBuf(nullptr)
   , mFrameData(nullptr)
   , mDataBufLen(0)
