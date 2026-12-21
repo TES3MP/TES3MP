@@ -175,6 +175,48 @@ LuaFunctionData *GetLuaFunctions()
 }
 #endif
 
+namespace
+{
+    // Message handler for lua_pcall that appends a stack traceback to the error message
+    int LuaTraceback(lua_State *lua)
+    {
+        const char *msg = lua_tostring(lua, 1);
+
+        if (msg == nullptr)
+        {
+            // The error object is not a string, try to convert it using its __tostring metamethod
+            if (luaL_callmeta(lua, 1, "__tostring") && lua_type(lua, -1) == LUA_TSTRING)
+                return 1;
+
+            msg = lua_pushfstring(lua, "(error object is a %s value)", luaL_typename(lua, 1));
+        }
+
+        luaL_traceback(lua, lua, msg, 1);
+        return 1;
+    }
+
+    // Call a Lua function like luabridge::LuaException::pcall, but with a message handler
+    // that adds a stack traceback to runtime errors
+    void LuaPcallWithTraceback(lua_State *lua, int nArgs, int nResults)
+    {
+        int tracebackIndex = lua_gettop(lua) - nArgs;
+        lua_pushcfunction(lua, LuaTraceback);
+        lua_insert(lua, tracebackIndex);
+
+        try
+        {
+            luabridge::LuaException::pcall(lua, nArgs, nResults, tracebackIndex);
+        }
+        catch (...)
+        {
+            lua_remove(lua, tracebackIndex);
+            throw;
+        }
+
+        lua_remove(lua, tracebackIndex);
+    }
+}
+
 void LangLua::LoadProgram(const char *filename)
 {
     int err = 0;
@@ -197,9 +239,16 @@ for (unsigned i = 0; i < functions_n; i++)
 
 tes3mp.endNamespace();
 
-if ((err = lua_pcall(lua, 0, 0, 0)) != 0) // Run once script for load in memory.
-    throw std::runtime_error("Lua script " + std::string(filename) + " error (" + std::to_string(err) + "): \"" +
-                        std::string(lua_tostring(lua, -1)) + "\"");
+    int tracebackIndex = lua_gettop(lua);
+    lua_pushcfunction(lua, LuaTraceback);
+    lua_insert(lua, tracebackIndex);
+
+    err = lua_pcall(lua, 0, 0, tracebackIndex); // Run once script for load in memory.
+    lua_remove(lua, tracebackIndex);
+
+    if (err != 0)
+        throw std::runtime_error("Lua script " + std::string(filename) + " error (" + std::to_string(err) + "): \"" +
+                            std::string(lua_tostring(lua, -1)) + "\"");
 
 }
 
@@ -266,7 +315,7 @@ boost::any LangLua::Call(const char *name, const char *argl, int buf, ...)
 
     va_end(vargs);
 
-    luabridge::LuaException::pcall(lua, n_args, 1);
+    LuaPcallWithTraceback(lua, n_args, 1);
     return boost::any(luabridge::LuaRef::fromStack(lua, -1));
 }
 
@@ -316,7 +365,7 @@ boost::any LangLua::Call(const char *name, const char *argl, const std::vector<b
         }
     }
 
-    luabridge::LuaException::pcall(lua, n_args, 1);
+    LuaPcallWithTraceback(lua, n_args, 1);
     return boost::any(luabridge::LuaRef::fromStack(lua, -1));
 }
 
