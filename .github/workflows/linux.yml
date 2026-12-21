@@ -1,0 +1,62 @@
+# Start of tes3mp change
+name: Linux build
+
+on:
+  push:
+    branches:
+      - '0.8.*'
+      - master
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Ubuntu 22.04 GCC
+            os: ubuntu-22.04
+            cc: gcc
+            cxx: g++
+          - name: Ubuntu 24.04 GCC
+            os: ubuntu-24.04
+            cc: gcc
+            cxx: g++
+          - name: Ubuntu 22.04 Clang
+            os: ubuntu-22.04
+            cc: clang
+            cxx: clang++
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          sudo CI/install_debian_deps.sh ${{ matrix.cc }} openmw-deps openmw-deps-dynamic
+          sudo apt-get install -y --no-install-recommends libluajit-5.1-dev
+
+      - name: Build CrabNet
+        run: |
+          git clone --depth 1 https://github.com/TES3MP/CrabNet ~/CrabNet
+          cmake -S ~/CrabNet -B ~/CrabNet \
+            -DCRABNET_ENABLE_DLL=OFF -DCRABNET_ENABLE_SAMPLES=OFF -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_CXX_FLAGS="-include cstdint"
+          cmake --build ~/CrabNet -- -j $(nproc)
+
+      - name: Configure
+        env:
+          CC: ${{ matrix.cc }}
+          CXX: ${{ matrix.cxx }}
+        run: CI/before_script.linux.sh
+
+      - name: Build
+        run: cmake --build build -- -j $(nproc)
+
+      - name: Check for tab characters
+        run: CI/check_tabs.sh
+# End of tes3mp change
