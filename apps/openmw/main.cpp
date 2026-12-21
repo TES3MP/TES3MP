@@ -200,6 +200,23 @@ bool parseOptions (int argc, char** argv, OMW::Engine& engine, Files::Configurat
         Print the multiplayer version first
     */
     Log(Debug::Info) << Utils::getVersionInfo("TES3MP client", TES3MP_VERSION, v.mCommitHash, TES3MP_PROTO_VERSION);
+
+    /*
+        Warn if the commit hash could not be read from the version file, because otherwise
+        connecting to a server fails with "Version mismatch" and nothing explains why
+    */
+    if (v.mCommitHash.find_first_not_of('\r') == std::string::npos)
+    {
+        boost::filesystem::path versionFile =
+            boost::filesystem::path(variables["resources"].as<Files::EscapePath>().mPath.string()) / "version";
+        boost::system::error_code ec;
+        versionFile = boost::filesystem::absolute(versionFile, ec).lexically_normal();
+        LOG_MESSAGE_SIMPLE(TimedLog::LOG_ERROR, "Could not read the commit hash from the version file \"%s\".",
+            versionFile.string().c_str());
+        LOG_MESSAGE_SIMPLE(TimedLog::LOG_ERROR, "Connecting to a server on the same version will fail with \"Version mismatch\".");
+        LOG_MESSAGE_SIMPLE(TimedLog::LOG_ERROR, "Make sure resources/version exists and is readable, and that the \"resources\" "
+            "setting in openmw.cfg points to the resources directory.");
+    }
     /*
         End of tes3mp addition
     */

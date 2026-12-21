@@ -153,7 +153,8 @@ int main(int argc, char *argv[])
 
     auto variables = launchOptions(argc, argv, cfgMgr);
 
-    auto version = Version::getOpenmwVersion(variables["resources"].as<Files::EscapeHashString>().toStdString());
+    std::string resourcesPath = variables["resources"].as<Files::EscapeHashString>().toStdString();
+    auto version = Version::getOpenmwVersion(resourcesPath);
 
     int logLevel = mgr.getInt("logLevel", "General");
     if (logLevel < TimedLog::LOG_VERBOSE || logLevel > TimedLog::LOG_FATAL)
@@ -225,6 +226,27 @@ int main(int argc, char *argv[])
     // Remove carriage returns added to version file on Windows
     version.mCommitHash.erase(std::remove(version.mCommitHash.begin(), version.mCommitHash.end(), '\r'), version.mCommitHash.end());
     sstr << version.mCommitHash;
+
+    /*
+        Start of tes3mp addition
+
+        Warn if the commit hash could not be read from the version file, because otherwise
+        clients are rejected with "Version mismatch" and nothing explains why
+    */
+    if (version.mCommitHash.empty())
+    {
+        boost::filesystem::path versionFile = boost::filesystem::path(resourcesPath) / "version";
+        boost::system::error_code ec;
+        versionFile = boost::filesystem::absolute(versionFile, ec).lexically_normal();
+        LOG_MESSAGE_SIMPLE(TimedLog::LOG_ERROR, "Could not read the commit hash from the version file \"%s\".",
+            versionFile.string().c_str());
+        LOG_MESSAGE_SIMPLE(TimedLog::LOG_ERROR, "Clients on the same version will be rejected with \"Version mismatch\".");
+        LOG_MESSAGE_SIMPLE(TimedLog::LOG_ERROR, "Make sure resources/version exists and is readable, and that the \"resources\" "
+            "setting in openmw.cfg points to the resources directory.");
+    }
+    /*
+        End of tes3mp addition
+    */
 
     peer->SetIncomingPassword(sstr.str().c_str(), (int) sstr.str().size());
 

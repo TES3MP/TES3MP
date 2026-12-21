@@ -305,6 +305,17 @@ void Networking::connect(const std::string &ip, unsigned short port, std::vector
                 {
                     errmsg = "Version mismatch!\nYour client is on version " TES3MP_VERSION "\n"
                         "Please make sure the server is on the same version.";
+                    // Start of tes3mp addition: explain a mismatch caused by a missing commit hash
+                    if (commitHashString.empty())
+                    {
+                        boost::filesystem::path versionFile = boost::filesystem::path(Main::getResDir()) / "version";
+                        boost::system::error_code ec;
+                        versionFile = boost::filesystem::absolute(versionFile, ec).lexically_normal();
+                        errmsg += "\n\nYour client could not read the commit hash from the version file\n"
+                            + versionFile.string() + "\nMake sure resources/version exists and is readable, and that the\n"
+                            "\"resources\" setting in openmw.cfg points to the resources directory.";
+                    }
+                    // End of tes3mp addition
                     queue = false;
                     break;
                 }
