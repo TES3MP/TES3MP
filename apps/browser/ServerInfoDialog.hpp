@@ -15,6 +15,8 @@ public:
     explicit ServerInfoDialog(const QString &addr, QWidget *parent = nullptr);
     ~ServerInfoDialog() override;
     bool isUpdated();
+    bool hasPassword() const;
+    void allowConnectWithoutInfo(const QString &addr);
     void setData(std::pair<RakNet::SystemAddress, QueryData> &newSD);
 public slots:
     void refresh();

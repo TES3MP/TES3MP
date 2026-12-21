@@ -214,6 +214,7 @@
    </attribute>
    <addaction name="actionPlay"/>
    <addaction name="separator"/>
+   <addaction name="actionAdd_by_IP"/>
    <addaction name="actionRefresh"/>
   </widget>
   <action name="actionAdd">

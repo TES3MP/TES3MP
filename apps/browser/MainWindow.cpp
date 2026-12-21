@@ -90,8 +90,39 @@ void MainWindow::addServerByIP()
 {
     bool ok;
     QString text = QInputDialog::getText(this, tr("Add Server by address"), tr("Address:"), QLineEdit::Normal, "", &ok);
-    if (ok && !text.isEmpty())
-        addServerAndUpdate(text);
+    if (!ok)
+        return;
+
+    QString addr = text.trimmed();
+    if (addr.isEmpty())
+        return;
+
+    // Default to the standard server port if none was given
+    if (!addr.contains(':'))
+        addr += ":25565";
+
+    ServerInfoDialog infoDialog(addr, this);
+    infoDialog.allowConnectWithoutInfo(addr);
+
+    if (!infoDialog.exec())
+        return;
+
+    QStringList arguments;
+    arguments.append(QLatin1String("--connect=") + addr.toLatin1());
+
+    if (!infoDialog.isUpdated() || infoDialog.hasPassword())
+    {
+        QString passw = QInputDialog::getText(this, tr("Connecting to: ") + addr,
+                                              infoDialog.isUpdated() ? tr("Password: ") : tr("Password (leave empty if none): "),
+                                              QLineEdit::Password, "", &ok);
+        if (!ok)
+            return;
+        if (!passw.isEmpty())
+            arguments.append(QLatin1String("--password=") + passw.toLatin1());
+    }
+
+    if (mGameInvoker->startProcess(QLatin1String("tes3mp"), arguments, true))
+        return qApp->quit();
 }
 
 void MainWindow::deleteServer()

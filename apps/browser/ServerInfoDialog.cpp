@@ -54,6 +54,19 @@ bool ServerInfoDialog::isUpdated()
     return sd.first != UNASSIGNED_SYSTEM_ADDRESS;
 }
 
+bool ServerInfoDialog::hasPassword() const
+{
+    return sd.second.GetPassword() == 1;
+}
+
+void ServerInfoDialog::allowConnectWithoutInfo(const QString &addr)
+{
+    // Used when connecting by address to a server that may not be listed on the master server:
+    // show the address and let the user try to connect even if the master server has no info about it
+    leAddr->setText(addr);
+    btnConnect->setEnabled(true);
+}
+
 void ServerInfoDialog::setData(std::pair<RakNet::SystemAddress, QueryData> &newSD)
 {
     sd = newSD;
