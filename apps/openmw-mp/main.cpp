@@ -24,6 +24,7 @@
 #include "Networking.hpp"
 #include "MasterClient.hpp"
 #include "Utils.hpp"
+#include "RequiredDataFilesGenerator.hpp"
 
 #include <apps/openmw-mp/Script/Script.hpp>
 
@@ -148,6 +149,17 @@ int main(int argc, char *argv[])
     Files::ConfigurationManager cfgMgr;
 
     breakpad(boost::filesystem::path(cfgMgr.getLogPath()).string());
+
+    /*
+        Start of tes3mp change
+
+        Generate requiredDataFiles.json from openmw.cfg instead of starting the server (#569)
+    */
+    if (isRequiredDataFilesGeneratorRequested(argc, argv))
+        return generateRequiredDataFiles(argc, argv);
+    /*
+        End of tes3mp change
+    */
 
     loadSettings(mgr);
 

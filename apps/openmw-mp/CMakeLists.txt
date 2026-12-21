@@ -44,6 +44,7 @@ set(NativeScript_Headers
 # local files
 set(SERVER
     main.cpp
+    RequiredDataFilesGenerator.cpp
     Player.cpp
     Networking.cpp
     MasterClient.cpp
